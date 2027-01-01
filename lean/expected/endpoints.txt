@@ -1,0 +1,184 @@
+def JJLk.C6.coin : ℝ → Bool → ℝ :=
+fun p bit => if bit = true then p else 1 - p
+def JJLk.C6.gate : {E : Type} → [DecidableEq E] → E → E → Bool → E → E :=
+fun {E} [DecidableEq E] a b bit x => if bit = true then (Equiv.swap a b) x else x
+structure JJLk.C6.Net {E Ω : Type} [DecidableEq E] (w : Ω → ℝ) (σ : Ω → Equiv.Perm E) : Type 1
+number of parameters: 5
+fields:
+  JJLk.C6.Net.gates : Type
+  JJLk.C6.Net.enum : Fintype self.gates
+  JJLk.C6.Net.bits : Ω ≃ (self.gates → Bool)
+  JJLk.C6.Net.rate : self.gates → ℝ
+  JJLk.C6.Net.valid : ∀ (i : self.gates), 0 ≤ self.rate i ∧ self.rate i ≤ 1
+  JJLk.C6.Net.a : self.gates → E
+  JJLk.C6.Net.b : self.gates → E
+  JJLk.C6.Net.distinct : ∀ (i : self.gates), self.a i ≠ self.b i
+  JJLk.C6.Net.order : List self.gates
+  JJLk.C6.Net.once : self.order.Nodup
+  JJLk.C6.Net.covers : ∀ (i : self.gates), i ∈ self.order
+  JJLk.C6.Net.law : ∀ (t : Ω), w t = ∏ g, JJLk.C6.coin (self.rate g) (self.bits t g)
+  JJLk.C6.Net.run : ∀ (t : Ω) (x : E),
+      List.foldl (fun y g => JJLk.C6.gate (self.a g) (self.b g) (self.bits t g) y) x self.order = (σ t) x
+constructor:
+  JJLk.C6.Net.mk {E Ω : Type} [DecidableEq E] {w : Ω → ℝ} {σ : Ω → Equiv.Perm E} (gates : Type) (enum : Fintype gates)
+    (bits : Ω ≃ (gates → Bool)) (rate : gates → ℝ) (valid : ∀ (i : gates), 0 ≤ rate i ∧ rate i ≤ 1) (a b : gates → E)
+    (distinct : ∀ (i : gates), a i ≠ b i) (order : List gates) (once : order.Nodup) (covers : ∀ (i : gates), i ∈ order)
+    (law : ∀ (t : Ω), w t = ∏ g, JJLk.C6.coin (rate g) (bits t g))
+    (run : ∀ (t : Ω) (x : E), List.foldl (fun y g => JJLk.C6.gate (a g) (b g) (bits t g) y) x order = (σ t) x) :
+    JJLk.C6.Net w σ
+def JJLk.C6.KU : {E Ω : Type} → [Fintype E] → [DecidableEq E] → [Fintype Ω] → ℕ → (Ω → ℝ) → (Ω → Equiv.Perm E) → Prop :=
+fun {E Ω} [Fintype E] [DecidableEq E] [Fintype Ω] k w σ =>
+  ∀ (I : Type) [inst_3 : Fintype I],
+    Fintype.card I ≤ k →
+      ∀ (x : I → E) (F : (I → E) → ℝ), (JJLk.C6.expect w fun t => F (⇑(σ t) ∘ x)) = JJLk.C6.avg fun p => F (⇑p ∘ x)
+def JJLk.C0.ordered : ℕ → (E : Type) → [Fintype E] → [DecidableEq E] → ℕ → Prop :=
+fun k E [Fintype E] [DecidableEq E] c => ∃ Ω x P N, N.cost ≤ c ∧ JJLk.C6.KU k P.w P.perm
+def JJLk.C0.least : (ℕ → Prop) → ℕ :=
+fun P => if h : ∃ c, P c then Nat.find h else 0
+@[reducible] def JJLk.C0.U : ℕ → ℕ → ℕ :=
+fun k n => JJLk.C0.least (JJLk.C0.ordered k (Fin n))
+structure JJLk.Pair.Prog (E : Type) [DecidableEq E] : Type 1
+number of parameters: 2
+fields:
+  JJLk.Pair.Prog.Ω : Type
+  JJLk.Pair.Prog.fin : Fintype self.Ω
+  JJLk.Pair.Prog.w : self.Ω → ℝ
+  JJLk.Pair.Prog.σ : self.Ω → Equiv.Perm E
+  JJLk.Pair.Prog.net : JJLk.C6.Net self.w self.σ
+constructor:
+  JJLk.Pair.Prog.mk {E : Type} [DecidableEq E] (Ω : Type) [fin : Fintype Ω] (w : Ω → ℝ) (σ : Ω → Equiv.Perm E)
+    (net : JJLk.C6.Net w σ) : JJLk.Pair.Prog E
+def JJLk.Pair.Prog.One : {E : Type} → [inst : DecidableEq E] → [Fintype E] → JJLk.Pair.Prog E → Prop :=
+fun {E} [DecidableEq E] [Fintype E] P => ∀ (x a : E), P.one x a = (↑(Fintype.card E))⁻¹
+def JJLk.Pair.Prog.Two : {E : Type} → [inst : DecidableEq E] → [Fintype E] → JJLk.Pair.Prog E → Prop :=
+fun {E} [DecidableEq E] [Fintype E] P =>
+  ∀ (x y a b : E), x ≠ y → a ≠ b → P.two x y a b = (↑(Fintype.card E) * (↑(Fintype.card E) - 1))⁻¹
+def JJLk.Pair.GridStep : ℕ → Prop :=
+fun C =>
+  ∀ (a b : ℕ), 4 ≤ a → 4 * a ≤ b → JJLk.C0.U 2 (2 ^ (a + b)) ≤ 2 ^ a * JJLk.C0.U 2 (2 ^ b) + C * (a + b) * 2 ^ (a + b)
+def JJLk.Pair.listPair : ℕ → ℕ → Prop :=
+fun n L =>
+  ∃ G x order a b p,
+    order.Nodup ∧
+      (∀ (i : G), i ∈ order) ∧
+        order.length ≤ L ∧
+          (∀ (i : G), a i ≠ b i) ∧
+            (∀ (i : G), 0 ≤ p i ∧ p i ≤ 1) ∧
+              ∀ (x_1 y : Fin 2 ↪ Fin n),
+                (∑ z,
+                    (∏ g, JJLk.C6.coin (p g) (z g)) *
+                      if (fun i => List.foldl (fun s g => JJLk.C6.gate (a g) (b g) (z g) s) (x_1 i) order) = ⇑y then 1
+                      else 0) =
+                  (↑(n.descFactorial 2))⁻¹
+JJLk.C0.direct_bits (k n : ℕ) (hk : 1 ≤ k) (hn : 1 ≤ n) :
+  ∃ G x order a b p,
+    order.Nodup ∧
+      (∀ (i : G), i ∈ order) ∧
+        order.length ≤ 3 * n.log2 ^ (2 * k.log2 + 1) * n ∧
+          order.length ≤ 3 * JJLk.C4.score n.log2 k.log2 * n ∧
+            (∀ (i : G), a i ≠ b i) ∧
+              (∀ (i : G), 0 ≤ p i ∧ p i ≤ 1) ∧
+                ∀ (J : Type) [inst : Fintype J],
+                  Fintype.card J ≤ k →
+                    ∀ (x_1 y : J → Fin n),
+                      (∑ z,
+                          (∏ g, JJLk.C6.coin (p g) (z g)) *
+                            if
+                                (fun j => List.foldl (fun s g => JJLk.C6.gate (a g) (b g) (z g) s) (x_1 j) order) =
+                                  y then
+                              1
+                            else 0) =
+                        ∑ π, (↑(Fintype.card (Equiv.Perm (Fin n))))⁻¹ * if ⇑π ∘ x_1 = y then 1 else 0
+JJLk.C0.question_four_two (k : ℕ) (hk : 1 ≤ k) {ε δ : ℝ} (hε : 0 < ε) (hδ : 0 < δ) :
+  ∃ N,
+    ∀ (n : ℕ),
+      N ≤ n →
+        ∃ G x order a b p,
+          order.Nodup ∧
+            (∀ (i : G), i ∈ order) ∧
+              ↑order.length ≤ δ * ↑n ^ (1 + ε) ∧
+                (∀ (i : G), a i ≠ b i) ∧
+                  (∀ (i : G), 0 ≤ p i ∧ p i ≤ 1) ∧
+                    ∀ (x_1 y : Fin k ↪ Fin n),
+                      (∑ z,
+                          (∏ g, JJLk.C6.coin (p g) (z g)) *
+                            if
+                                (fun j => List.foldl (fun s g => JJLk.C6.gate (a g) (b g) (z g) s) (x_1 j) order) =
+                                  ⇑y then
+                              1
+                            else 0) =
+                        (↑(n.descFactorial k))⁻¹
+JJLk.Pair.matching (b : ℕ) (hb : 1 ≤ b) :
+  ∃ P,
+    P.cost ≤ 2 * b * 2 ^ b ∧
+      P.One ∧
+        ∀ (i : Fin (2 ^ (b - 1))) (a c : Bool × Fin (2 ^ (b - 1))),
+          a ≠ c → P.two (false, i) (true, i) a c + P.two (true, i) (false, i) a c = 2 / (2 ^ b * (2 ^ b - 1))
+JJLk.Pair.exists_sharp {a m : ℕ} (ha : 1 ≤ a) (hm : m = 2 ^ a) : ∃ π, JJLk.Pair.Sharp π
+JJLk.Pair.choose_bias (m k g n : ℕ) (hm : 4 ≤ m) (hg : g = m * (m - 1)) (hn : n = 2 * k) (hbig : m ^ 4 ≤ n) :
+  ∃ p,
+    0 ≤ p ∧
+      p ≤ 1 ∧
+        have A := ↑(k / g) * ↑g * p;
+        A * (2 / (↑n * (↑n - 1))) = (↑n - 2 * A / (↑m - 1)) * (↑n)⁻¹ * (↑n)⁻¹
+JJLk.Pair.prepare_bound (M N G : Type) [Fintype M] [Fintype N] [Fintype G] [DecidableEq M] [DecidableEq N]
+  (hm : 2 ≤ Fintype.card M) (hn : 2 ≤ Fintype.card N) (hg : Fintype.card G = Fintype.card M * (Fintype.card M - 1))
+  (π : G → Equiv.Perm M) (hπ : JJLk.Pair.Sharp π) :
+  ∃ P,
+    P.cost ≤
+        Fintype.card M * JJLk.C0.U 2 (Fintype.card N) +
+              (Fintype.card N * (JJLk.C0.U 1 (Fintype.card M) + Fintype.card M) +
+                Fintype.card M ^ 2 * JJLk.C0.U 2 (Fintype.card M)) +
+            Fintype.card M * JJLk.C0.U 1 (Fintype.card N) +
+          Fintype.card N * JJLk.C0.U 1 (Fintype.card M) ∧
+      ∀ (x y : N × M), x ≠ y → ∃ c d, ∀ (u v : N × M), u ≠ v → P.two x y u v = c + d * if u.1 = v.1 then 1 else 0
+JJLk.Pair.finish_bound (M I G : Type) [Fintype M] [Fintype I] [Fintype G] [DecidableEq M] [DecidableEq I]
+  (hm : 4 ≤ Fintype.card M) (he : Even (Fintype.card M)) (hbig : Fintype.card M ^ 4 ≤ Fintype.card (Bool × I))
+  (hg : Fintype.card G = Fintype.card M * (Fintype.card M - 1)) (π : G → Equiv.Perm M) (hπ : JJLk.Pair.Sharp π)
+  (Q : JJLk.Pair.Prog (Bool × I)) (hQ : Q.One)
+  (hmatch :
+    ∀ (i : I) (a b : Bool × I),
+      a ≠ b →
+        Q.two (false, i) (true, i) a b + Q.two (true, i) (false, i) a b =
+          2 / (↑(Fintype.card (Bool × I)) * (↑(Fintype.card (Bool × I)) - 1))) :
+  ∃ R,
+    R.cost ≤ Fintype.card (Bool × I) * Fintype.card M + Fintype.card M * Q.cost ∧
+      ∃ z, ∀ (u v : (Bool × I) × M), u ≠ v → R.push (fun x y => if x.1 = y.1 then 1 else 0) u v = z
+JJLk.Pair.pair_grid : JJLk.Pair.GridStep 6
+JJLk.Pair.pair_cost (n : ℕ) (hn : 1 ≤ n) : JJLk.C0.U 2 n ≤ 6498 * n * n.log2
+JJLk.Pair.pair_lower (n : ℕ) (hn : 2 ≤ n) : ↑n * Real.log ↑n ≤ 2 * ↑(JJLk.C0.U 2 n) * Real.log 2
+JJLk.Pair.question_four_three :
+  ∃ D,
+    0 < D ∧
+      ∀ (n : ℕ),
+        2 ≤ n →
+          ∃ G x order a b p,
+            order.Nodup ∧
+              (∀ (i : G), i ∈ order) ∧
+                order.length ≤ D * n * n.log2 ∧
+                  (∀ (i : G), a i ≠ b i) ∧
+                    (∀ (i : G), 0 ≤ p i ∧ p i ≤ 1) ∧
+                      ∀ (x_1 y : Fin 2 ↪ Fin n),
+                        (∑ z,
+                            (∏ g, JJLk.C6.coin (p g) (z g)) *
+                              if
+                                  (fun i => List.foldl (fun s g => JJLk.C6.gate (a g) (b g) (z g) s) (x_1 i) order) =
+                                    ⇑y then
+                                1
+                              else 0) =
+                          (↑(n.descFactorial 2))⁻¹
+JJLk.Pair.list_pair_iff {n : ℕ} (hn : 2 ≤ n) (L : ℕ) : JJLk.Pair.listPair n L ↔ JJLk.C0.U 2 n ≤ L
+JJLk.Pair.question_four_three_theta : (fun n => ↑(JJLk.C0.U 2 n)) =Θ[Filter.atTop] fun n => ↑n * Real.log ↑n
+'JJLk.C0.direct_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JJLk.C0.question_four_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JJLk.Pair.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JJLk.Pair.exists_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JJLk.Pair.choose_bias' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JJLk.Pair.prepare_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JJLk.Pair.finish_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JJLk.Pair.pair_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JJLk.Pair.pair_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JJLk.Pair.pair_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JJLk.Pair.question_four_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JJLk.Pair.list_pair_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JJLk.Pair.question_four_three_theta' depends on axioms: [propext, Classical.choice, Quot.sound]

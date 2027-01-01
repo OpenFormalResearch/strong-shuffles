@@ -1,0 +1,38 @@
+{
+  "Cli": {
+    "files": 3,
+    "tree_sha256": "2680f7ffbf383d7dea7f3e0ad506f971a8e7c18bb8b3527f6f7952bf650eab41"
+  },
+  "LeanSearchClient": {
+    "files": 4,
+    "tree_sha256": "0e7b4c1c7e6cbc2b838d57197eff4afde6d7c8b8a4ed0d146163a160703c9102"
+  },
+  "Qq": {
+    "files": 14,
+    "tree_sha256": "b8faa0ad87ca899c347006eeccf127afbf478abaa531ba5b0f26abb882bad1dd"
+  },
+  "aesop": {
+    "files": 138,
+    "tree_sha256": "d53eddacf30633bc5b6eebcbe0fbd84f9e5a8d0ae038bc7a7a3d89cc6d9a06bf"
+  },
+  "batteries": {
+    "files": 187,
+    "tree_sha256": "f109f29a1363978902d28eee754ff9eef55f660d19fc700fa2270db7a049887e"
+  },
+  "importGraph": {
+    "files": 50,
+    "tree_sha256": "5d4e2f7f73cef8e0c03c6167cee6cfba2db1662cbdef15f90fa4f58d6c703c21"
+  },
+  "mathlib": {
+    "files": 8713,
+    "tree_sha256": "8bdc4d5f30ebba2aade1ac8da123aa906f8025d5bcc5c15c4bd2f8dd0a29a174"
+  },
+  "plausible": {
+    "files": 13,
+    "tree_sha256": "c1bdb3cc70c9cbde3f327bac438ba0e8ed9dcb82d9fa3fad34730dd1048cbf78"
+  },
+  "proofwidgets": {
+    "files": 46,
+    "tree_sha256": "b7443ab5a4318fc406625c1484a7e70133bc3866a27b84b5eb815d5d2ef77b93"
+  }
+}

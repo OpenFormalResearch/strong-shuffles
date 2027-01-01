@@ -1,0 +1,144 @@
+\section{A rectangular construction for pairs}\label{sec:grid}
+\begin{proposition}\label{prop:grid}
+Let $m=2^a$ and $N=2^b$, with $a\ge4$ and $b\ge4a$. Then
+\[
+ T_2(mN)\le mT_2(N)+6(a+b)mN .
+\]
+\end{proposition}
+
+\begin{proof}
+We use the $g=m(m-1)$ affine maps $x\mapsto ux+v$ of $\F_m$,
+where $u\ne0$. Given two ordered pairs of distinct elements, exactly
+one map takes the first pair to the second. We use each map once per
+complete group of $g$ blocks. The maps are fixed in advance.
+Averaging over blocks will give the effect of averaging over maps
+without requiring a common random choice.
+
+\subsection*{Reducing the two-point law to one statistic}
+Start with $m$ rows of length $N$. Fix two distinct input positions.
+In every row run an independent strong shuffle of order two. If the
+inputs were in one row, their columns are now uniform and distinct.
+If they were in different rows, the columns are independent and
+uniform. In particular every ordered pair of distinct columns has
+the same probability, and on a coincidence the common column is
+uniform whenever this event has positive probability.
+
+Group the columns into batches of $g$, leaving fewer than $g$ columns
+over. In a full batch run independent copies of the same strong
+shuffle of order one on the $m$ rows, one copy per column. Follow each copy
+by its assigned affine permutation. Use a strong shuffle of order
+two in each leftover column. Every column makes a single label
+uniform. For any two distinct input rows the average two-point law
+over the columns is uniform on distinct rows. Indeed, within a full
+batch the common law before the affine permutations is supported on
+distinct pairs, and each such pair has a uniform orbit with
+multiplicity one.
+
+To track the result of these two stages, let $f((i,s),(j,t))$
+denote the output probability for the two labels, using row indices
+$i,j$ and column indices $s,t$. When $s\ne t$ this is a constant
+$A$ independent of all four indices, by independence between columns.
+When $s=t$ only $i\ne j$ can carry mass. The sum
+\[
+                  \sum_s f((i,s),(j,s))=B
+                  \qquad(i\ne j)
+\]
+is independent of $i,j$ by the averaged law. In fact,
+\[
+ (A,B)=\begin{cases}
+ (1/[N(N-1)m^2],0) & \text{inputs in the same row},\\
+ (1/[N^2m^2],1/[Nm(m-1)]) & \text{inputs in different rows}.
+ \end{cases}
+\]
+Uniformity conditional on a specified common column is unnecessary.
+
+Now apply independent strong shuffles of order one in every row.
+In different rows each entry of the new probability function equals
+$[N(N-1)A+B]/N^2$. In one row the old mass on ordered distinct
+columns was already constant at $A$, so a common permutation leaves
+it constant. The law is therefore a linear combination of the
+constant function and the indicator of equal rows.
+
+Next apply independent strong shuffles of order one in every column.
+For an ordered pair of distinct output positions, the preimages are
+in equal rows with probability $1/m$ if the columns differ and
+with probability zero if the columns agree. This uses the one-point
+law of the inverse shuffles. Transpose the array by changing our
+notation. It now has $N$ rows of length $m$ and the law has the form
+\[
+        c+dF,\qquad F(x,y)=\ind\{\text{$x,y$ are in the same row}\}.
+\]
+The constants $c,d$ may depend on the input pair. The schedule does
+not. It suffices to transport $F$ to a constant on distinct pairs.
+
+\subsection*{Removing the equal-row statistic}
+Pair the $N=2K$ rows arbitrarily. Put
+\[
+ q=\lfloor K/g\rfloor,\qquad
+ W=\frac{N(m-1)(N-1)}{2(mN-1)},\qquad p=\frac{W}{qg}.
+\]
+Since $N\ge m^4$ and $m\ge16$, we have $K\ge mg$. Hence
+$qg\ge K-g\ge K(m-1)/m\ge W>0$. Use $q$ full batches of $g$
+row pairs. In each active row pair give the two rows names $0,1$.
+Choose a fixed perfect matching of the $m$ columns with one
+orientation for each edge. For each oriented edge $(u,v)$, swap
+$(0,u)$ with $(1,v)$ with probability $p$, independently.
+Use the same template in each row pair of a batch, with the column
+names permuted by the assigned affine map. This amounts to choosing
+the endpoints of the swaps. The remaining row pairs are idle.
+Write $w_i=p$ on active pairs and $w_i=0$ otherwise, so
+$\sum_i w_i=W$.
+
+For this calculation extend $F$ to be one on the diagonal.
+Let $H$ be its transport by these swaps. It vanishes across
+different row pairs. In pair $i$, suppress the index $i$ on the
+positions and put
+\[
+ B_i(u,v)=\sum_{s,t\in\{0,1\}}H((s,u),(t,v)).
+\]
+The diagonal of $H$ remains one. Within an active row pair
+exactly one of the two positions in column $u$ is incident to a
+swap. Its preimage changes rows with probability $p$. In an idle
+pair neither position changes rows. Hence
+\[
+ H((0,u),(1,u))=w_i,\qquad
+ B_i(u,u)=2+2w_i,\qquad \sum_v B_i(u,v)=2m .
+\]
+The last equality follows because each row sum of the matrix of
+$F$ on positions is $m$ and is preserved by simultaneous permutation.
+In a full batch the average of $B_i(u,v)$ for fixed $u\ne v$ equals
+the average over distinct columns of the template. The displayed
+identities give this average as $2-2p/(m-1)$. An idle pair contributes
+$2$. Thus
+\[
+                   \sum_i B_i(u,v)=N-\frac{2W}{m-1}
+                   \qquad(u\ne v).
+\]
+
+Finally, independently in every column, apply Lemma~\ref{lem:matching}
+on the $N$ rows with the prescribed row matching. Within one column,
+$H$ restricted to distinct rows is its weighted adjacency function.
+Between different columns the inverse permutations give independent
+uniform rows. The transported values in the two cases are respectively
+\[
+       \frac{2W}{N(N-1)}\qquad\text{and}\qquad
+       \frac{N-2W/(m-1)}{N^2}.
+\]
+Both equal $(m-1)/(mN-1)$. Diagonal values were only used for
+accounting, since permutations preserve distinctness. Thus the
+original law becomes constant on distinct pairs. Conservation of
+probability forces this constant to be $1/[mN(mN-1)]$ for every input.
+
+\subsection*{Cost}
+In addition to $mT_2(N)$ for the initial rows, the successive stages
+use at most
+\[
+ \underbrace{N(am+m)+m^2 a^3m}_{\text{first columns}}
+   +mbN+Nam+Nm+2mbN
+\]
+gates. Here a fixed affine permutation costs at most $m$ deterministic
+swaps, and the fewer than $m^2$ leftover columns use~\eqref{eq:small}.
+The swaps within paired rows use at most $Nm$ gates. For $a\ge4$
+we have $a^2\le 2^a=m$ by induction, so $m^2 a^3m\le amN$.
+The extra cost is at most $(3a+3b+2)mN$, proving the proposition.
+\end{proof}

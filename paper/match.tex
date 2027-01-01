@@ -1,0 +1,48 @@
+\section{Mixing a fixed matching}\label{sec:match}
+We next prove Theorem~\ref{thm:sharp}. A random permutation $\pi$
+transports a function $f$ on ordered distinct tuples by the rule
+\[
+                 P_\pi f(x)=\E f(\pi^{-1}x).
+\]
+In particular, input mass functions are transported to output mass
+functions. The operators preserve constants and total mass. Independent
+successive permutations transport functions in chronological order.
+
+\begin{lemma}\label{lem:matching}
+Let $M$ be a prescribed perfect matching on $N\ge2$ points, with
+$N$ a power of two. A single schedule of length at most $2N\log_2 N$
+makes each individual label uniform and, simultaneously for every
+assignment of real weights to $M$, sends its weighted adjacency
+function to a constant on ordered distinct pairs. For each edge the
+adjacency function takes its weight on both ordered orientations
+and vanishes off the matching. The schedule is independent of
+the weights.
+\end{lemma}
+\begin{proof}
+A fair swap suffices when $N=2$. For $N=2b\ge4$, write the edges
+as $A_iB_i$, $1\le i\le b$, with weights $w_i$ of sum $W$.
+Partition the indices into ordered pairs $(i,j)$. For each such
+pair swap $A_i$ with $B_j$ independently with probability
+$p=(b-1)/(2b-1)$. A success moves the two edges to $B_iB_j$
+and $A_iA_j$, respectively.
+
+Recurse independently on the two sides, using the fixed matchings
+of indices. For any outcome of the first swaps the internal
+adjacency functions are supported on these matchings. Induction
+makes their expectations over the recursive coins constant on
+each side. Average also over the first swaps and call the resulting
+unconditional constants $a$ and $d$. The expected total internal
+edge weight is $pW$, hence $a+d=2pW/[b(b-1)]$. Each surviving
+cross edge has its endpoints sent independently to uniform points
+of their respective sides. Its survival probability is $1-p$, so
+the unconditional cross value is $c=(1-p)W/b^2$. Thus $a+d=2c$.
+
+Each label is uniform within its current side, conditional on
+the first swaps. Finally swap each $A_i$ with $B_i$ independently and fairly.
+Every label is now uniform. A pair with a common index has
+value $c$ by symmetry of the adjacency function, while a pair
+with different indices has value $(a+d+2c)/4=c$. The recurrence
+for the length is $L(2b)=2L(b)+3b/2$ with $L(2)=1$, which gives the stated bound.
+In particular the output value is $2W/[N(N-1)]$ by conservation
+of mass, also for $N=2$.
+\end{proof}

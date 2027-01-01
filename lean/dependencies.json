@@ -1,0 +1,51 @@
+{
+  "lean": "leanprover/lean4:v4.36.0",
+  "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "sources": {
+    "mathlib": {
+      "repo": "leanprover-community/mathlib4",
+      "rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "sha256": "0fe05bcc667f0b0dbcd7e7e10f4614a474eb6715bac250182d0281bb7c9c876f"
+    },
+    "plausible": {
+      "repo": "leanprover-community/plausible",
+      "rev": "054b228ce0ac61d767c6e71ba73a24728f191b72",
+      "sha256": "b4603df64709d628172b32bfa3fe96524eeb3a62ab4042d58ffb258693c4d816"
+    },
+    "LeanSearchClient": {
+      "repo": "leanprover-community/LeanSearchClient",
+      "rev": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9",
+      "sha256": "a0ab7e0b3ec259e0f218a7433097fb0a1c64729792155645eb4f7ee659d005ac"
+    },
+    "importGraph": {
+      "repo": "leanprover-community/import-graph",
+      "rev": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0",
+      "sha256": "87d8eeb924c53b2bc4d35e9e706fd15608fad4da880efda9bf2267f08e8ce88b"
+    },
+    "proofwidgets": {
+      "repo": "leanprover-community/ProofWidgets4",
+      "rev": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203",
+      "sha256": "eb4dd3d135c6f87d4525e730ec4a3c52683cbc06dbceb3166ae6be9cd963fdec"
+    },
+    "aesop": {
+      "repo": "leanprover-community/aesop",
+      "rev": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a",
+      "sha256": "124d88dd049f354e09ccee1e99cf7488f42e986f1c00a40ca39e46647d26c3dd"
+    },
+    "Qq": {
+      "repo": "leanprover-community/quote4",
+      "rev": "ff055a2fcc835935e0ae607339b455a5f5896b4b",
+      "sha256": "2ff3d91e60a43bdd111f0274a1446c6e501d0a4c04d1b4636be91d1ed2cfa35f"
+    },
+    "batteries": {
+      "repo": "leanprover-community/batteries",
+      "rev": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+      "sha256": "dfb91e30d8a0f7665d3b7c1ca7ffcae70e973d35a6a6cea09a913589a64fd016"
+    },
+    "Cli": {
+      "repo": "leanprover/lean4-cli",
+      "rev": "50810f72af7618bee62fe9800dc26e806c188703",
+      "sha256": "b6f215885669e6dc829decb0282d9a67163a9da6c14503136fc6ec4493d412b2"
+    }
+  }
+}

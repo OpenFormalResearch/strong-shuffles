@@ -1,0 +1,7 @@
+# Rights and notices
+
+No project-wide licence is granted in this review snapshot for the new manuscript, formal proofs or audit utilities. Existing third-party rights and licences continue to apply to their respective material. Review the applicable permissions before copying, adapting or redistributing any part.
+
+[The Rolle lemma file](lean/K7Rolle.lean) contains adaptations of parts of Mathlib's [LocalExtr/Polynomial.lean](https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Analysis/Calculus/LocalExtr/Polynomial.lean) and [Deriv/Polynomial.lean](https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Analysis/Calculus/Deriv/Polynomial.lean). It retains the authors' and copyright notices, identifies the adaptation and uses local proofs and narrower imports. Keep those notices and [the accompanying Mathlib Apache 2.0 licence](lean/Mathlib-LICENSE.txt). This file does not assign that licence to the remainder of the project.
+
+[The dependency manifest](lean/dependencies.json) identifies the external Lean libraries. Their source trees and compiled libraries are not bundled. The audit uses Lean's replay and axiom collection facilities. The paper cites third-party research without including copies of those articles. This inventory is intended to support a rights review and is not a legal opinion.

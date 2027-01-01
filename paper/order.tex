@@ -1,0 +1,127 @@
+\section{Halving the order of a shuffle}\label{sec:half}
+Balanced selections also occur in the recursive construction of
+$t$-wise uniform permutations by Finucane, Peled and Yaari~\cite{fpy}.
+Here the sampler itself must be implemented by independent lazy
+transpositions, with a bound on the number of gates.
+
+Mark a fixed half of $2m$ positions red. Write $S_k(2m)$ for the
+minimum cost of a schedule sending the red set to a random $m$-set
+whose inclusion probabilities for sets of size at most $k$ agree
+with those of a uniform $m$-set. By inclusion-exclusion this gives
+the entire colour pattern on any at most $k$ positions. Equivalently,
+expectations of all polynomials of degree at most $k$ in the red
+indicators agree with uniform sampling, since the indicators are
+idempotent. The inverse schedule gives the division shuffle
+of~\cite[Section 3.2]{jjl} for $k=2$. The construction in
+\cite[Lemma 3.3]{jjl} already uses complementary biases $q,1-q$.
+For higher orders we control mixed centred moments across quarters.
+
+\begin{lemma}\label{lem:direction}
+Suppose $\sigma$ is such a sampler on $2m$ positions for a distinguished
+half $Q$. For $1\le h\le k$, perform independent strong shuffles
+of order $h$ on $Q$ and its complement, then apply $\sigma$.
+This composite is a strong shuffle of order $h$ on $2m$ positions.
+In particular,
+\[
+ T_k(2m)\le 2T_k(m)+S_k(2m).
+\]
+\end{lemma}
+\begin{proof}
+Read the schedule in reverse. The half containing $\sigma^{-1}(x)$
+is determined by whether $x\in\sigma(Q)$. Thus any at most $h$
+distinct inputs are assigned to halves just as under a uniform
+permutation. The target tuple prescribes a pattern with $a$ inputs
+assigned to $Q$ and $b$ to its complement. Both counts are at most
+$m$, so its probability $(m)_a(m)_b/(2m)_{a+b}$ is positive.
+Given any realization of $\sigma$ yielding this pattern, the two
+independent inverse shuffles send the inputs to any specified
+compatible ordered destinations with probability $1/((m)_a(m)_b)$.
+Multiplying gives $1/(2m)_{a+b}$, and inversion preserves this property.
+\end{proof}
+
+\begin{proposition}\label{prop:order}
+For $m$ even, $k\ge2$ and $h=\lfloor k/2\rfloor$,
+\[
+ S_k(2m)\le 2 S_k(m)+4T_h(m/2)+2m.
+\]
+\end{proposition}
+\begin{proof}
+Let $L$ start red and $R$ blue, with $m$ positions each. Use a
+perfect matching across $L,R$ with the parameters of
+Lemma~\ref{lem:pb}. The red counts on $L,R$ now have their joint
+law under uniform sampling, and will no longer change. Within
+either half the red indicators are independent. Pair the sites
+of that half by complementary parameters and swap fairly within
+every pair. Split the half into quarters $Q,Q'$ of the original
+set, taking one site of each pair for each quarter. All pairings and quarters are fixed before any coins are tossed.
+The red indicators in the two halves are coupled by the cross-block
+swaps. For all subsequent operations in both halves we use fresh
+independent coins, independent also of the cross-block swaps.
+
+Within each half run the following two steps.
+\begin{enumerate}
+\item Apply independent strong shuffles of order $h$ to $Q,Q'$.
+\item Apply a sampler of order $k$ with distinguished half $Q$ on
+the union $Q\cup Q'$.
+\end{enumerate}
+The sampler acts on these positions whatever colours currently
+occupy them. Its defining property concerns the image of the
+fixed set $Q$.
+
+\paragraph{Inside one half.}
+Just before step 1, denote the centred red indicators in the two
+quarters by $X_i,Y_i$, indexed so that $i$ identifies a matched
+pair. Each variable has mean zero, since the swap within that
+pair was fair and the two original means were complementary.
+The pairs are independent across $i$, though $X_i,Y_i$ can be
+dependent. Hence
+\[
+ \E\prod_{i\in I} X_i\prod_{j\in J}Y_j=0
+                       \qquad\text{unless }I=J .
+\]
+Indeed, any index in the symmetric difference gives a single
+mean-zero factor.
+
+For unequal numbers of distinct sites in the two quarters, condition
+only on the two permutations in step 1. The two preimage index sets
+have different sizes, so their symmetric difference is nonempty.
+The centred moment therefore vanishes even if one size exceeds $h$.
+For equal sizes $\ell$ with $2\ell\le k$, the two preimage index sets
+are independent uniform $\ell$-subsets, since $\ell\le h$.
+Thus the centred moment depends only on the two sizes.
+Expanding the uncentred product gives the same conclusion for
+inclusion probabilities of at most $k$ sites.
+
+For a set $D$ of at most $k$ sites in this half and the permutation
+$\sigma$ of step 2, the only statistic now needed is
+\[
+          |\sigma^{-1}(D)\cap Q|=|D\cap\sigma(Q)|.
+\]
+This has the law it would have under a uniform permutation.
+Thus the final inclusion probability for $D$ equals that after
+a full shuffle of this half. Since the total red count in the half
+has the correct distribution, this is the desired probability.
+This calculation used the unconditional moments within the half.
+Conditioning on the count before centring the indicators would have
+destroyed their required independence across pairs.
+
+\paragraph{Across the cut.}
+Take $s$ sites in $L$ and $r$ in $R$, where $s+r\le k$ and,
+by interchanging the names of the halves if necessary, $r\le h$.
+Expose everything except the composite of steps 1 and 2 in $R$.
+It is independent of all exposed coins, and by
+Lemma~\ref{lem:direction} it is itself a strong shuffle of order $h$.
+Write $Z$ for the final red count in $L$ and $I$ for the indicator
+that the $s$ chosen sites there are red. The conditional probability
+that all the chosen sites are red is
+\[
+                         I\frac{(m-Z)_r}{(m)_r}.
+\]
+This is a polynomial of degree at most $s+r$ in the final indicators
+in $L$. By the calculation inside one half its expectation agrees
+with the uniform model. In that model, given the configuration
+in $L$, the same formula holds because the remaining red set in
+$R$ is uniform of size $m-Z$. Finally, the crossing and fair
+swaps cost $m+m$ gates, the four quarter shuffles cost $4T_h(m/2)$,
+and the two half samplers cost $2S_k(m)$. This proves the assertion.
+\end{proof}

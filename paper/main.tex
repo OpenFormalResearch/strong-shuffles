@@ -1,0 +1,48 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=27mm,top=23mm,bottom=24mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Strong shuffles by independent lazy transpositions},pdfauthor={},pdfsubject={Unsigned AI-generated research draft for review}}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\E}{\mathbb E}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Prob}{\mathbb P}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks
+\title{\bfseries Strong shuffles by independent\\lazy transpositions}
+\author{}
+\date{\small AI-generated research draft for human review \quad $\cdot$ \quad 1 January 2027}
+\begin{document}
+\maketitle
+\begin{abstract}
+For $1\le k\le n$, a strong shuffle of order $k$ on $n$ positions sends every ordered
+$k$-tuple of distinct labels to an exactly uniform ordered tuple of
+distinct positions. The same fixed sequence of independent lazy
+transpositions must work for every input. For each fixed positive
+integer $k$ we construct such a sequence of length
+$O_k(n(\log(2n))^{1+2\lfloor\log_2 k\rfloor})$.
+For pairs we show that the minimum length is $\Theta(n\log n)$.
+These bounds answer Questions 4.2 and 4.3 of Janzer, Johnson and Leader.
+For the first bound we pair complementary biases and use centred
+moments so that the shuffles within each quarter need only have
+order $\lfloor k/2\rfloor$ for $k\ge2$. For the
+second we use a rectangular array to reduce the two-point law to
+one statistic, then remove it by mixing a fixed matching.
+\end{abstract}
+\input{intro}
+\input{glue}
+\input{order}
+\input{rates}
+\input{match}
+\input{grid}
+\input{closing}
+\end{document}

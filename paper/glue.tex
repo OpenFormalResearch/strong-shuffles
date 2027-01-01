@@ -1,0 +1,54 @@
+\section{Crossing a cut}
+We use the hypergeometric splitting idea of Angel and Holroyd
+\cite[Construction 3]{ah} and Groenland, Johnston, Radcliffe
+and Scott~\cite[proof of Lemma~10, Eq.~(4)]{gjrs}. See also Hui and Park~\cite{hp} for the Bernoulli representation.
+We recall a short proof to record
+the symmetry of the parameters needed later.
+
+\begin{lemma}\label{lem:pb}
+Let $A\ge B\ge1$. There are $B$ independent Bernoulli variables
+whose sum $X$ has the law
+\[
+ \Prob(X=j)=\binom A j\binom B j\bigg/\binom{A+B}B .
+\]
+If $A=B$ is even, their parameters can be partitioned into
+complementary pairs $p,1-p$.
+\end{lemma}
+\begin{proof}
+Put $P(z)=\sum_{j=0}^B\binom A j\binom B jz^j$. By Leibniz's rule
+\[
+ \frac{1}{B!}\frac{d^B}{dx^B}\left(x^A(x-1)^B\right)
+       =x^A P\!\left(\frac{x-1}{x}\right).
+\]
+Rolle's theorem, counting multiplicities, puts all roots of this
+derivative in $[0,1]$. The multiplicity at zero is $A-B$, and one
+is not a root. Hence the $B$ roots of $P$ are negative. Vandermonde's identity gives $P(1)=\binom{A+B}B$. Factoring
+$P(z)/P(1)$ into factors $1-p+pz$ now proves the first assertion.
+When $A=B$, $P$ is reciprocal, and reciprocal roots give complementary
+parameters. In even degree the root $-1$ has even multiplicity.
+\end{proof}
+
+\begin{lemma}\label{lem:glue}
+For $A\ge B\ge1$,
+\[
+ T_k(A+B)\le 2T_k(A)+2T_k(B)+B .
+\]
+\end{lemma}
+\begin{proof}
+Apply strong shuffles of order $k$ within blocks of sizes $A,B$.
+Use a matching of $B$ cross-block swaps with the parameters in
+Lemma~\ref{lem:pb}, then apply independent strong shuffles of order
+$k$ within the blocks again. To see this works, fix any $j\le k$
+distinct labels. Conditional on the middle permutation, the labels
+from each initial block sample distinct positions uniformly from that
+block, independently across the blocks. Their destination block
+probabilities therefore depend on the middle permutation only through
+the numbers sent between blocks, given by the matrix
+\[
+                 \begin{pmatrix} A-X &X\\X&B-X\end{pmatrix}.
+\]
+The same observation applies to a hypothetical uniform middle permutation,
+in which case $X$ has exactly the law of Lemma~\ref{lem:pb}.
+Thus the block pattern has the correct law. The last shuffles make the locations uniform without replacement
+inside each destination block, independently across blocks.
+\end{proof}

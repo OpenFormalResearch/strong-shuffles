@@ -1,0 +1,69 @@
+\section{The problem}
+A lazy transposition interchanges two prescribed distinct positions with a
+prescribed probability $p\in[0,1]$ and otherwise does nothing. A schedule fixes
+all pairs and probabilities in advance. Its coins are mutually independent.
+We give operations in chronological order. A schedule is a
+\emph{strong $(k,n)$-shuffle} if for every $1\le j\le\min(k,n)$
+the induced permutation $\pi$ satisfies
+\[
+ \Prob\big[\pi(x_i)=y_i\ \text{for all }1\le i\le j\big]=1/(n)_j
+\]
+for all ordered lists of distinct $x_i$ and of distinct $y_i$.
+Here $(s)_j=s(s-1)\cdots(s-j+1)$, with $(s)_0=1$.
+Taking marginals shows that it suffices to check $u=\min(k,n)$.
+Indeed, extend the inputs to $u$ labels. Each prescribed $j$-tuple
+of images has $(n-j)_{u-j}$ extensions.
+Write $T_k(n)$ for the minimum length, denoted by
+$U_k^{\rm all}(n)$ in Janzer, Johnson and Leader~\cite{jjl}
+when $1\le k\le n$. Their convention of increasing inputs gives
+the same property by reordering coordinates. We allow $k>n$ for
+recursive calls, so $T_k(n)=T_n(n)$ in that range. Put $T_k(1)=0$.
+If uniformity is required for only one prescribed input pair,
+the minimum is $2n-3$ for $n\ge2$
+\cite[Theorem~1.3]{jjl}.
+
+\begin{theorem}\label{thm:general}
+For every fixed integer $k\ge1$,
+\[
+             T_k(n)=O_k\big(n(\log(2n))^{1+2\lfloor\log_2 k\rfloor}\big).
+\]
+\end{theorem}
+\begin{theorem}\label{thm:sharp}
+The minimum length for pairs satisfies $T_2(n)=\Theta(n\log n)$.
+\end{theorem}
+
+Theorem~\ref{thm:general} gives $T_k(n)=o(n^{1+\eps})$ for
+each fixed $k$ and each $\eps>0$. In particular it gives the
+big-$O$ bound asked for in Question 4.2 of~\cite{jjl}.
+For pairs Janzer, Johnson and Leader give
+$T_2(n)\le 4n(\log_2 n)^2$ \cite[Theorem~1.5 and p.~14]{jjl}.
+Theorem~\ref{thm:sharp} answers their Question 4.3 about the order
+of growth. Sections 2--4 prove the general bound. Sections 5--7
+use its dyadic special cases and a second construction for pairs.
+Both proofs count gates with exact biases. Neither addresses the
+complexity of generating a biased coin from unbiased bits.
+
+Czumaj~\cite[Theorems 3.4--3.6]{cz} obtains approximate uniformity
+for partial permutations using switching networks. Exactness matters
+here. With finitely many fair switches every event has dyadic
+probability, whereas $1/(n(n-1))$ is not dyadic for any $n\ge3$.
+
+\paragraph{Conventions.}
+Reversing any schedule realizes the inverse permutation in law,
+by reading the same independent coins backwards. In particular,
+it preserves the strong shuffle property. Fixed relabellings of
+positions can be commuted past later gates by conjugating the pairs.
+At the end of a strong shuffle the resulting fixed relabelling may
+be dropped, since it preserves uniformity. We count swaps with
+probability one whenever they are used. If strict biases are required,
+commute these swaps to the end and delete them together with any
+zero-probability swaps. Every copy of a schedule uses fresh coins,
+including copies in disjoint blocks.
+
+A fully uniform permutation costs at most $\binom n2$ gates.
+Inductively shuffle the first $n-1$ positions, then exchange position
+$n$ with $j=1,\ldots,n-1$ in order with probability $1/(n-j+1)$.
+The first success, or position $n$ if there is none, is uniform.
+Conditional on these last coins the other labels remain uniform
+on the remaining positions. This also handles any bounded initial
+range of sizes.

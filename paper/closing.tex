@@ -1,0 +1,100 @@
+\section{The order of growth for pairs}
+\begin{proof}[Proof of Theorem~\ref{thm:sharp}]
+Write $R_e=T_2(2^e)/2^e$. We claim $R_e\le De$ with $D=19^2$.
+For $0\le e<20$ use $T_2(1)=0$ and~\eqref{eq:small}.
+For $e\ge20$ take $a=\lfloor e/5\rfloor$, $b=e-a$.
+Then $a\ge4$, $b\ge4a$ and $e\le6a$. By Proposition~\ref{prop:grid}
+and induction,
+\[
+                  R_e\le R_b+6e\le Db+36a\le De .
+\]
+For $n=2^j$ or $3\cdot2^j$ we obtain $T_2(n)\le 2nH(n)$
+with $H(n)=1+D\lfloor\log_2 n\rfloor$, using Lemma~\ref{lem:glue}
+on $2^{j+1}$ and $2^j$ in the second case.
+For all remaining $n$ take $A,B$ as in Section 4, with $B\le n/3$.
+The same induction gives $T_2(n)\le9nH(n)=O(n\log n)$.
+
+For completeness we give a proof of the one-label lower bound
+of Janzer, Johnson and Leader~\cite[Theorem~1.4]{jjl}.
+Consider any schedule of $L$ gates making every label uniform.
+Keep its pairs and replace every bias by $1/2$ in a reference
+experiment. Let $K(x,y)$ be the reference probability that label
+$x$ ends at $y$. Fix a complete realization of the original coins
+and let $\pi$ be the resulting permutation.
+If label $x$ is at an endpoint at $h_x$ gates just before they
+act, its path can be followed in the reference experiment with
+probability $2^{-h_x}$. Thus $K(x,\pi(x))\ge2^{-h_x}$ and
+\[
+            \sum_x -\log K(x,\pi(x))\le 2L\log 2 ,
+\]
+because $\sum_x h_x=2L$. Each $K(x,y)$ is positive by uniformity
+of the original output and the path bound. Since
+$\sum_y K(x,y)=1$, averaging the left side over the original
+schedule gives at least $n\log n$ by convexity of $-\log$.
+Every strong shuffle of order two makes each label uniform, so
+$T_2(n)\ge \tfrac12 n\log_2 n$.
+\end{proof}
+
+\begin{remark}
+The pair bound can also be read independently of the order reduction
+in Section 3. Use one round of fair matching swaps along each binary
+coordinate, pairing sites that differ only in that bit. Each
+round replaces that bit by a fresh uniform bit for each fixed
+label. This gives the one-point law on a dyadic block. In the
+leftover columns a full shuffle costs at most $\binom m2$ per column,
+hence less than $m^4/2\le mN$ in total. This still gives
+Proposition~\ref{prop:grid}. For $e<20$ the same full shuffle
+gives $R_e\le 2^{18}$, so the induction works with $D=2^{18}$.
+\end{remark}
+
+\paragraph{Formal verification and AI disclosure.}
+The accompanying Lean~4 development proves the bounds in
+Theorems~\ref{thm:general} and~\ref{thm:sharp} for independent gates.
+It includes the grid recurrence, the two-sided asymptotic statement
+and a comparison with lists of gates for pairs. Some numerical
+estimates differ between the paper and the formal proofs.
+OpenAI's ChatGPT and Codex agents developed the arguments, wrote
+the manuscript and Lean proofs, and ran the formal checks. A human
+organizer set the goals and coordinated the work. Gemini supplied
+literature leads. This unsigned draft has not undergone independent
+human peer review. References to earlier results are welcome.
+
+\begingroup
+\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{2pt}
+\bibitem{ah}
+O. Angel and A. E. Holroyd.
+Perfect shuffling by lazy swaps.
+\emph{Electron. Commun. Probab.} 23 (2018), 1--11.
+\href{https://doi.org/10.1214/18-ECP151}{DOI 10.1214/18-ECP151}.
+\href{https://arxiv.org/abs/1802.05200v2}{arXiv:1802.05200v2}.
+\bibitem{cz}
+A. Czumaj.
+Random permutations using switching networks.
+\emph{Proc. STOC} (2015), 703--712.
+\href{https://doi.org/10.1145/2746539.2746629}{DOI 10.1145/2746539.2746629}.
+\bibitem{fpy}
+H. Finucane, R. Peled and Y. Yaari.
+A recursive construction of $t$-wise uniform permutations.
+\emph{Random Structures \& Algorithms} 46 (2015), 531--540.
+\href{https://doi.org/10.1002/rsa.20509}{DOI 10.1002/rsa.20509}.
+\bibitem{gjrs}
+C. Groenland, T. Johnston, J. Radcliffe and A. Scott.
+Perfect shuffling with fewer lazy transpositions.
+\href{https://arxiv.org/abs/2208.06629v1}{arXiv:2208.06629v1} (2022).
+\bibitem{hp}
+S. Hui and C. J. Park.
+The representation of hypergeometric random variables using independent Bernoulli random variables.
+\emph{Comm. Statist. Theory Methods} 43 (2014), 4103--4108.
+\href{https://doi.org/10.1080/03610926.2012.705941}{DOI 10.1080/03610926.2012.705941}.
+\bibitem{jjl}
+B. Janzer, J. R. Johnson and I. Leader.
+Partial shuffles by lazy swaps.
+\emph{SIAM J. Discrete Math.} 37 (2023), 2544--2557.
+\href{https://doi.org/10.1137/22M1530677}{DOI 10.1137/22M1530677}.
+All numbering and pagination refer to
+\href{https://arxiv.org/abs/2210.13286v1}{arXiv:2210.13286v1}.
+Both questions appear on p.~14.
+\end{thebibliography}
+\endgroup

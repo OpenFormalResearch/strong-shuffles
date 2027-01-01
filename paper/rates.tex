@@ -1,0 +1,47 @@
+\section{A binomial bound}
+\begin{proof}[Proof of Theorem~\ref{thm:general}]
+We induct on $a$ simultaneously for all positive integers $k$,
+using $\binom ai=0$ for $i>a$. In particular, $k$ may exceed the
+size of a recursive block. Put $d=\lfloor\log_2 k\rfloor$. We claim
+\[
+ \frac{T_k(2^a)}{2^a}\ \le\
+ f_{a,d}:=\sum_{j=1}^d\binom a{2j}+
+                    \frac12\sum_{j=0}^d\binom a{2j+1}.
+ \tag{1}\label{eq:f}
+\]
+For the sampler use the bound $S_k(2^a)/2^a\le g_{a,d}$,
+where $g_{a,d}=f_{a,d}-f_{a-1,d}$ for $a\ge1$.
+The base $d=0$ follows by swapping across a perfect matching fairly
+to sample at order one, then using Lemma~\ref{lem:direction} recursively.
+The bases $a=0$ for shuffles and $a=1$ for both are immediate.
+By Pascal's identity, for $d\ge1$, $a\ge2$,
+\[
+ g_{a,d}-g_{a-1,d}=1+f_{a-2,d-1}.
+\]
+As $\lfloor\log_2\lfloor k/2\rfloor\rfloor=d-1$,
+Proposition~\ref{prop:order} gives exactly the required estimate
+for the sampler. Lemma~\ref{lem:direction} now gives~\eqref{eq:f}.
+
+For arbitrary $n$, set $a=\lfloor\log_2 n\rfloor$ and
+$H_k(n)=1+f_{a,d}$. This is nondecreasing in $n$ for each $k$.
+For $N=2^j$ or $3\cdot 2^j$ with $j\ge0$ we have
+$T_k(N)\le 2N H_k(N)$. In the latter case apply Lemma~\ref{lem:glue}
+to $2^{j+1}$ and $2^j$, obtaining at most $2N f_{j+1,d}+N/3$.
+For any other $n$ take the largest such $A<n$ and put $B=n-A$.
+Consecutive special sizes starting at $2$ have ratio at most $3/2$,
+so $B\le n/3$. Induction on $n$ at the same order $k$ now gives
+\[
+ T_k(n)\le 4A H_k(n)+18B H_k(n)+B
+          \le (4n+15B)H_k(n)\le 9nH_k(n).
+\]
+For fixed $k$, $H_k(n)$ grows at most as a constant times
+$(\log(2n))^{2d+1}$. This proves the theorem.
+\end{proof}
+
+We will use the following simple consequences of~\eqref{eq:f}.
+For $a\ge1$,
+\begin{equation}\label{eq:small}
+ T_1(2^a)\le a2^a,\qquad T_2(2^a)\le a^3 2^a.
+\end{equation}
+Indeed $f_{a,0}=a/2$ and
+$f_{a,1}=\binom a2+(a+\binom a3)/2\le a^3$.

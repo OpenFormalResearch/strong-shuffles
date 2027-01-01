@@ -1,0 +1,1658 @@
+MODULE	K6Core	26	13
+MODULE	K5Restrict	6	0
+MODULE	K6Blocks	15	2
+MODULE	K0Pull	34	7
+MODULE	K0Mixed	42	13
+MODULE	K6Red	2	6
+MODULE	K6Inverse	3	0
+MODULE	K6Bridge	11	0
+MODULE	K3Moments	14	7
+MODULE	K0Post	25	9
+MODULE	K0Short	17	6
+MODULE	K0Counts	16	0
+MODULE	K1Pair	14	2
+MODULE	K1Split	9	5
+MODULE	K1Arena	31	20
+MODULE	K1Physical	20	6
+MODULE	K1Cross	9	12
+MODULE	K1Center	14	0
+MODULE	K1Finsets	13	19
+MODULE	K1Symmetry	12	9
+MODULE	K1Gates	11	13
+MODULE	K1Sequence	27	16
+MODULE	K1Red	12	14
+MODULE	K6Program	46	16
+MODULE	K1Net	7	0
+MODULE	K3Sides	15	6
+MODULE	K3Expand	11	5
+MODULE	K3Lift	10	3
+MODULE	K3Rows	15	16
+MODULE	K3Smooth	3	0
+MODULE	K3Uniform	5	3
+MODULE	K3Forward	4	0
+MODULE	K3Eta	13	2
+MODULE	K4Hyper	8	0
+MODULE	K7Law	29	29
+MODULE	K7Rolle	6	0
+MODULE	K7Roots	30	0
+MODULE	K7Exist	8	1
+MODULE	K7Pair	14	0
+MODULE	K7Test	4	0
+MODULE	K7Row	2	0
+MODULE	K4Couple	2	0
+MODULE	K6Serial	20	16
+MODULE	K6Post	23	26
+MODULE	K7Eta	10	12
+MODULE	K0Construct	13	3
+MODULE	K6Base	21	23
+MODULE	K6Law	8	2
+MODULE	K1One	37	12
+MODULE	K4Dyadic	21	0
+MODULE	K4Order	40	0
+MODULE	K4Grid	37	0
+MODULE	K4Main	20	0
+MODULE	K4Sharp	33	0
+MODULE	K0Cost	16	0
+MODULE	K4Binomial	46	10
+MODULE	K4Tail	25	0
+MODULE	K3RectCore	17	9
+MODULE	K6Rect	20	15
+MODULE	K3Rect	5	0
+MODULE	K7Cross	27	4
+MODULE	K0Min	29	0
+MODULE	K4Weight	8	0
+MODULE	K0Main	6	0
+MODULE	ExactQuestion	11	3
+MODULE	JPBase	31	22
+MODULE	JPAlgebra	15	0
+MODULE	JPBlock	32	24
+MODULE	JPBlockLaw	14	2
+MODULE	JGLocal	7	0
+MODULE	JGColumns	2	0
+MODULE	JGRows	3	0
+MODULE	JGPrepare	1	0
+MODULE	JCDet	20	35
+MODULE	JFSharp	7	0
+MODULE	JCColumns	6	0
+MODULE	JDEvent	8	6
+MODULE	JDKU	3	0
+MODULE	JDProg	10	0
+MODULE	JZFront	3	0
+MODULE	JESpec	2	12
+MODULE	JEMass	10	0
+MODULE	JTCore	17	23
+MODULE	JASpec	19	0
+MODULE	JALaw	6	2
+MODULE	JANet	14	0
+MODULE	JASwaps	1	0
+MODULE	JEBlock	3	0
+MODULE	JTBatch	1	0
+MODULE	JHBias	17	0
+MODULE	JMCore	32	1
+MODULE	JMSwaps	19	0
+MODULE	JMSides	8	0
+MODULE	JMWitness	5	0
+MODULE	JMMatching	4	0
+MODULE	JPBlockPush	2	0
+MODULE	JXFinish	19	13
+MODULE	JZBack	3	0
+MODULE	JZNormalize	4	0
+MODULE	JFAffine	5	1
+MODULE	JNBounds	4	0
+MODULE	JRRate	19	0
+MODULE	JZGrid	10	0
+MODULE	JLPath	20	2
+MODULE	JLLower	10	0
+MODULE	JLTheta	5	0
+MODULE	JZEnd	3	0
+MODULE	JZLists	17	27
+CONST	K6Core	JJLk.C6.expect_const	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Core	JJLk.C6.KU.norm	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Core	JJLk.C6.expect	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Core	JJLk.C6.avg_change	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Core	JJLk.C6.image_mem	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Core	JJLk.C6.inverseThen._proof_2	theorem	false	false	propext,Quot.sound
+CONST	K6Core	JJLk.C6.inverseThen._proof_1	theorem	false	false	propext,Quot.sound
+CONST	K6Core	JJLk.C6.inverseThen	def	false	false	propext,Quot.sound
+CONST	K6Core	JJLk.C6.align	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Core	JJLk.C6.side_extension	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Core	JJLk.C6.mass_sum	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Core	JJLk.C6.expect_congr	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Core	JJLk.C6.mass.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Core	JJLk.C6.KU.ordered	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Core	JJLk.C6.mass	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Core	JJLk.C6.mass.congr_simp	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Core	JJLk.C6.avg	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Core	JJLk.C6.leftSet	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Core	JJLk.C6.expect.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Core	JJLk.C6.before._proof_2	theorem	false	false	propext,Quot.sound
+CONST	K6Core	JJLk.C6.before._proof_1	theorem	false	false	propext,Quot.sound
+CONST	K6Core	JJLk.C6.before	def	false	false	propext,Quot.sound
+CONST	K6Core	JJLk.C6.expect_comm	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Core	JJLk.C6.KU	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Core	JJLk.C6.avg.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Core	JJLk.C6.leftSet.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K5Restrict	JJLk.C5.restrict_eq	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K5Restrict	JJLk.C5.split_observable	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K5Restrict	JJLk.C5.restrict_eq_of_subset	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K5Restrict	_private.K5Restrict.0.JJLk.C5.restrict_eq_of_subset._simp_1_1	theorem	true	false	propext,Quot.sound
+CONST	K5Restrict	JJLk.C5.tilted_moment	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K5Restrict	_private.K5Restrict.0.JJLk.C5.tilted_moment._simp_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K6Blocks	_private.K6Blocks.0.JJLk.C6.inverse_restrict._simp_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K6Blocks	JJLk.C6.combined	def	false	false	propext,Quot.sound
+CONST	K6Blocks	JJLk.C6.left_block	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Blocks	JJLk.C6.SK	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Blocks	JJLk.C6.avg.congr_simp	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Blocks	JJLk.C6.blockAvg	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Blocks	_private.K6Blocks.0.JJLk.C6.inverse_restrict._simp_1_2	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K6Blocks	JJLk.C6.blocks	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Blocks	JJLk.C6.inverse_avg	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Blocks	JJLk.C6.productMass	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Blocks	JJLk.C6.block_invariant	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Blocks	JJLk.C6.inverse_restrict	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Blocks	JJLk.C6.productMass.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Blocks	JJLk.C6.combine	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Blocks	JJLk.C6.right_block	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Pull	JJLk.C0.Shuffle.w	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Pull	JJLk.C0.Shuffle.mk.injEq	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Pull	JJLk.C0.Shuffle.nonneg	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Pull	JJLk.C0.mem_pull	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Pull	JJLk.C0.Shuffle.smooth	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Pull	JJLk.C0.Shuffle.noConfusion	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Pull	JJLk.C0.Shuffle.recOn	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Pull	JJLk.C0.Shuffle.chance.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Pull	JJLk.C0.Shuffle.uniform_smooth	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Pull	_private.K0Pull.0.JJLk.C0.mem_pull._simp_1_3	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K0Pull	JJLk.C0.pull_card	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Pull	JJLk.C0.Shuffle.chance_eq_sum	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Pull	JJLk.C0.Shuffle.rec	recursor	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Pull	JJLk.C0.Shuffle	inductive	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Pull	JJLk.C0.test	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Pull	JJLk.C0.Shuffle.casesOn	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Pull	JJLk.C0.Shuffle.mk.sizeOf_spec	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Pull	JJLk.C0.pull.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Pull	_private.K0Pull.0.JJLk.C0.Shuffle.chance_eq_sum._simp_1_3	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K0Pull	JJLk.C0.Shuffle.mk._flat_ctor	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Pull	JJLk.C0.Shuffle.ctorIdx	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Pull	JJLk.C0.Shuffle._sizeOf_inst	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Pull	JJLk.C0.Shuffle.noConfusionType	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Pull	JJLk.C0.test.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Pull	JJLk.C0.Shuffle.perm	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Pull	_private.K0Pull.0.JJLk.C0.mem_pull._simp_1_2	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K0Pull	JJLk.C0.Shuffle.mk	constructor	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Pull	JJLk.C0.pull	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Pull	JJLk.C0.Shuffle.mk.inj	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Pull	JJLk.C0.Shuffle.uniformSets	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Pull	JJLk.C0.Shuffle.norm	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Pull	JJLk.C0.Shuffle.mk.noConfusion	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Pull	JJLk.C0.Shuffle._sizeOf_1	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Pull	JJLk.C0.Shuffle.chance	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split.balance	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split.right	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split.recOn	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split.cut	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split.rec	recursor	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split	inductive	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split.w	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split.left	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split.reflect._proof_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split._sizeOf_1	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split.small_right	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	_private.K0Mixed.0.JJLk.C0.Split.compare._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split.mk._flat_ctor	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split.replace._proof_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split.mk.sizeOf_spec	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split.noConfusion	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split.replace_eq	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split.moment.congr_simp	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split.avgRight_eq	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split.replace	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split.noConfusionType	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split.finish.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.test.congr_simp	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	_private.K0Mixed.0.JJLk.C0.Split.compare._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split.compare	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split.mk	constructor	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split.mirror	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split.avgRight	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split.casesOn	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.Same	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split.mk.injEq	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	_private.K0Mixed.0.JJLk.C0.Split.replace_eq._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split.replaced_compare	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split._sizeOf_inst	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split.finish	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split.moment.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split.ctorIdx	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split.mk.noConfusion	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split.moment	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split.avgRight.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split.mk.inj	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Mixed	JJLk.C0.Split.reflect	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Red	JJLk.C6.redSplit._proof_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Red	JJLk.C6.redSplit	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Inverse	JJLk.C6.KU.inverse_list	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Inverse	JJLk.C6.KU.inverse	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Inverse	JJLk.C6.KU.inverse_image	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Bridge	JJLk.C6.redSplit_test	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Bridge	JJLk.C6.pull_eq_image	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Bridge	JJLk.C6.KU.uniformSets	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Bridge	JJLk.C6.redSplit.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Bridge	JJLk.C6.sides_test	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Bridge	JJLk.C6.combine_of_moments	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Bridge	JJLk.C6.SK_of_moments	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Bridge	JJLk.C0.Split.mk.congr_simp	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Bridge	_private.K6Bridge.0.JJLk.C6.pull_preimage._simp_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K6Bridge	JJLk.C6.pull_preimage	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Bridge	JJLk.C6.KU.smooth	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Moments	JJLk.C3.Smooth	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Moments	JJLk.C3.uniformWeight	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Moments	JJLk.C3.applyLaw	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Moments	JJLk.C3.imageMom	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Moments	JJLk.C3.moment	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Moments	JJLk.C3.profile	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Moments	JJLk.C3.moment.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Moments	JJLk.C3.pull_subset	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Moments	_private.K3Moments.0.JJLk.C3.applyLaw_eq._simp_1_3	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K3Moments	JJLk.C3.pull_cap	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Moments	JJLk.C3.uniformLaw	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Moments	JJLk.C3.applyLaw_profile	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Moments	JJLk.C3.applyLaw.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Moments	JJLk.C3.applyLaw_eq	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Post	_private.K0Post.0.JJLk.C0.Shuffle.post._simp_1	theorem	true	false	propext,Quot.sound
+CONST	K0Post	JJLk.C0.Shuffle.halves.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Post	JJLk.C0.Shuffle.fixed	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Post	JJLk.C0.Shuffle.post_right	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Post	JJLk.C0.Shuffle.mk.congr_simp	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Post	JJLk.C0.Shuffle.halves	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Post	_private.K0Post.0.JJLk.C0.Shuffle.post_moment._simp_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K0Post	JJLk.C0.Shuffle.stationary	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Post	JJLk.C0.Shuffle.post.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Post	JJLk.C0.Shuffle.post._proof_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Post	JJLk.C0.Shuffle.post	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Post	_private.K0Post.0.JJLk.C0.Shuffle.fixed._simp_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K0Post	JJLk.C0.Shuffle.post_left	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Post	_private.K0Post.0.JJLk.C0.Shuffle.post_left._simp_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K0Post	_private.K0Post.0.JJLk.C0.Shuffle.post_right._simp_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K0Post	JJLk.C0.Shuffle.post._proof_2	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Post	JJLk.C0.Shuffle.flat._proof_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Post	JJLk.C0.Shuffle.flat	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Post	_private.K0Post.0.JJLk.C0.Shuffle.stationary._simp_1_1	theorem	true	false	propext,Quot.sound
+CONST	K0Post	JJLk.C0.Shuffle.post_moment	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Post	JJLk.C0.Shuffle.after._proof_2	theorem	false	false	propext,Quot.sound
+CONST	K0Post	JJLk.C0.Shuffle.after._proof_1	theorem	false	false	propext,Quot.sound
+CONST	K0Post	JJLk.C0.Shuffle.after	def	false	false	propext,Quot.sound
+CONST	K0Post	_private.K0Post.0.JJLk.C0.Shuffle.post_left._simp_1_2	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K0Post	_private.K0Post.0.JJLk.C0.Shuffle.post_right._simp_1_2	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K0Short	JJLk.C0.Shuffle.chance.congr_simp	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Short	JJLk.C0.Shuffle.stable_left	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Short	_private.K0Short.0.JJLk.C0.Split.first_finish._simp_1_2	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K0Short	JJLk.C0.Split.first_finish	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Short	_private.K0Short.0.JJLk.C0.Shuffle.short._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	K0Short	JJLk.C0.Split.avgRight.congr_simp	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Short	JJLk.C0.Shuffle.stable_right	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Short	JJLk.C0.Split.first.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Short	_private.K0Short.0.JJLk.C0.Shuffle.short._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K0Short	JJLk.C0.Pure	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Short	JJLk.C0.Shuffle.ref	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Short	JJLk.C0.Shuffle.short	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Short	JJLk.C0.Split.first._proof_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Short	JJLk.C0.Split.first	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Short	_private.K0Short.0.JJLk.C0.Shuffle.stable_right._simp_1_1	theorem	true	false	propext,Quot.sound
+CONST	K0Short	_private.K0Short.0.JJLk.C0.Shuffle.stable_left._simp_1_1	theorem	true	false	propext,Quot.sound
+CONST	K0Short	JJLk.C0.Split.weaker	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Counts	JJLk.C0.avg_positions	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Counts	JJLk.C3.moment.congr_simp	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Counts	JJLk.C0.Counts	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Counts	_private.K0Counts.0.JJLk.C0.Counts.mirror._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K0Counts	JJLk.C0.ref_left	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Counts	JJLk.C0.Counts.mirror	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Counts	JJLk.C0.Counts.transfer	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Counts	JJLk.C0.flat_invariant	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Counts	JJLk.C3.uniformWeight.congr_simp	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Counts	JJLk.C0.ref_right	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Counts	JJLk.C3.uniformLaw.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Counts	JJLk.C0.Shuffle.flat.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Counts	JJLk.C0.Counts.uniform	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Counts	_private.K0Counts.0.JJLk.C0.ref_right._simp_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K0Counts	_private.K0Counts.0.JJLk.C0.ref_left._simp_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K0Counts	_private.K0Counts.0.JJLk.C0.flat_invariant._simp_1_1	theorem	true	false	propext,Quot.sound
+CONST	K1Pair	JJLk.C1.mass.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Pair	JJLk.C1.mass_sum	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Pair	JJLk.C1.bern	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Pair	JJLk.C1.red_count	theorem	false	false	propext
+CONST	K1Pair	JJLk.C1.mass_nonneg	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Pair	JJLk.C1.red.eq_1	theorem	false	false	
+CONST	K1Pair	JJLk.C1.both_red	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Pair	JJLk.C1.mass._proof_1	theorem	false	false	propext
+CONST	K1Pair	JJLk.C1.Trial	def	false	false	
+CONST	K1Pair	JJLk.C1.red_marginal	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Pair	JJLk.C1.bern_nonneg	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Pair	JJLk.C1.mass	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Pair	JJLk.C1.red	def	false	false	
+CONST	K1Pair	JJLk.C1.bern.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Split	JJLk.C1.count	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Split	JJLk.C1.W_nonneg	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Split	JJLk.C1.W	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Split	JJLk.C1.W_sum	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Split	JJLk.C1.child_moment	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Split	JJLk.C1.child	def	false	false	
+CONST	K1Split	JJLk.C1.count_both	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Split	JJLk.C1.child_expect	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Split	JJLk.C1.child_point	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Arena	JJLk.C1.reflect	def	false	false	
+CONST	K1Arena	_private.K1Arena.0.JJLk.C1.false_count._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K1Arena	JJLk.C1.joint_reflect	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Arena	JJLk.C1.fair_sum	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Arena	JJLk.C1.joint_view	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Arena	JJLk.C1.reflect.eq_1	theorem	false	false	
+CONST	K1Arena	JJLk.C1.reflect_twice	theorem	false	false	propext,Quot.sound
+CONST	K1Arena	JJLk.C1.Arena	def	false	false	
+CONST	K1Arena	JJLk.C1.parentCount.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Arena	JJLk.C1.joint_first	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Arena	JJLk.C1.true_count	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Arena	JJLk.C1.swapCount.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Arena	JJLk.C1.reds.eq_1	theorem	false	false	
+CONST	K1Arena	JJLk.C1.reflectPerm.eq_1	theorem	false	false	propext,Quot.sound
+CONST	K1Arena	_private.K1Arena.0.JJLk.C1.total_count._proof_1_6	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K1Arena	JJLk.C1.mass_reflect	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Arena	JJLk.C1.view	def	false	false	
+CONST	K1Arena	JJLk.C1.reflectPerm	def	false	false	propext,Quot.sound
+CONST	K1Arena	JJLk.C1.reds	def	false	false	
+CONST	K1Arena	JJLk.C1.count_complement	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Arena	JJLk.C1.joint_moment	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Arena	JJLk.C1.view.eq_1	theorem	false	false	
+CONST	K1Arena	JJLk.C1.joint_child	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Arena	JJLk.C1.swapCount	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Arena	JJLk.C1.total_count	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Arena	JJLk.C1.false_count	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Arena	JJLk.C1.joint_nonneg	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Arena	JJLk.C1.joint._proof_1	theorem	false	false	propext
+CONST	K1Arena	JJLk.C1.joint	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Arena	JJLk.C1.joint_sum	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Arena	JJLk.C1.parentCount	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Physical	JJLk.C1.toggle	def	false	false	
+CONST	K1Physical	JJLk.C1.crossing	def	false	false	
+CONST	K1Physical	JJLk.C1.toggle.eq_1	theorem	false	false	
+CONST	K1Physical	JJLk.C1.crossing.eq_1	theorem	false	false	
+CONST	K1Physical	JJLk.C1.shuffle._proof_1	theorem	false	false	propext
+CONST	K1Physical	JJLk.C1.crossing_twice	theorem	false	false	propext
+CONST	K1Physical	JJLk.C1.W.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Physical	JJLk.C1.within.eq_1	theorem	false	false	
+CONST	K1Physical	JJLk.C1.colour	theorem	false	false	propext,Quot.sound
+CONST	K1Physical	JJLk.C1.within	def	false	false	
+CONST	K1Physical	JJLk.C1.within_twice	theorem	false	false	propext
+CONST	K1Physical	JJLk.C1.shuffle._proof_2	theorem	false	false	propext
+CONST	K1Physical	JJLk.C1.physical_moment	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Physical	JJLk.C1.child.eq_1	theorem	false	false	
+CONST	K1Physical	JJLk.C1.toggle_twice	theorem	false	false	propext
+CONST	K1Physical	JJLk.C1.Site	def	false	false	
+CONST	K1Physical	JJLk.C1.joint_product	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Physical	_private.K1Physical.0.JJLk.C1.physical_moment._simp_1_1	theorem	true	false	propext,Quot.sound
+CONST	K1Physical	JJLk.C1.shuffle	def	false	false	propext
+CONST	K1Physical	JJLk.C1.joint.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Cross	JJLk.C1.count.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Cross	JJLk.C1.pack.eq_1	theorem	false	false	Quot.sound
+CONST	K1Cross	JJLk.C1.pack._proof_1	theorem	false	false	Quot.sound
+CONST	K1Cross	JJLk.C1.crossing_law	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Cross	JJLk.C1.pack._proof_2	theorem	false	false	
+CONST	K1Cross	JJLk.C1.crossing_test	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Cross	JJLk.C1.paired.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Cross	JJLk.C1.paired	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Cross	JJLk.C1.pack	def	false	false	Quot.sound
+CONST	K1Center	JJLk.C1.central._proof_1	theorem	false	false	propext
+CONST	K1Center	JJLk.C1.central	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Center	JJLk.C1.localCenter	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Center	JJLk.C1.central_two	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Center	JJLk.C1.centralMoment	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Center	JJLk.C1.central_prod	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Center	JJLk.C1.centralMoment.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Center	JJLk.C1.central_ne	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Center	JJLk.C1.localCenter.congr_simp	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Center	JJLk.C1.central_diag	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Center	JJLk.C1.central.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Center	JJLk.C1.localCenter.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Center	JJLk.C1.central_ne_card	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Center	JJLk.C1.central_zero	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Finsets	JJLk.C1.row_balance	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Finsets	JJLk.C1.rowSet.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Finsets	JJLk.C1.rowSet	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Finsets	JJLk.C1.H	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Finsets	JJLk.C1.slice	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Finsets	JJLk.C1.rowSet_law	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Finsets	JJLk.C1.mem_rowSet	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Finsets	JJLk.C1.inter_card	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Finsets	JJLk.C1.slice.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Finsets	JJLk.C1.H.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Finsets	JJLk.C1.mem_slice	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Finsets	JJLk.C1.card_rowSet	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Finsets	JJLk.C1.slice_card	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Symmetry	JJLk.C1.mirrorPerm	def	false	false	propext,Quot.sound
+CONST	K1Symmetry	JJLk.C1.mirror_red	theorem	false	false	propext,Quot.sound
+CONST	K1Symmetry	JJLk.C1.mirrorPerm.eq_1	theorem	false	false	propext,Quot.sound
+CONST	K1Symmetry	JJLk.C1.mirror_twice	theorem	false	false	propext,Quot.sound
+CONST	K1Symmetry	JJLk.C1.row_law	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Symmetry	JJLk.C1.row_exchange	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Symmetry	JJLk.C1.mirror_set	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Symmetry	JJLk.C1.mirror_mass	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Symmetry	JJLk.C1.mirror_joint	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Symmetry	JJLk.C1.row_same	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Symmetry	JJLk.C1.mirror	def	false	false	
+CONST	K1Symmetry	JJLk.C1.mirror.eq_1	theorem	false	false	
+CONST	K1Gates	JJLk.C1.allBits._proof_2	theorem	false	false	
+CONST	K1Gates	JJLk.C1.allBits._proof_1	theorem	false	false	Quot.sound
+CONST	K1Gates	JJLk.C1.bitAt.eq_1	theorem	false	false	
+CONST	K1Gates	JJLk.C1.bitAt	def	false	false	
+CONST	K1Gates	JJLk.C1.all_product	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Gates	JJLk.C1.gate_count	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Gates	JJLk.C1.allBits	def	false	false	Quot.sound
+CONST	K1Gates	JJLk.C1.rates_valid	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Gates	JJLk.C1.rates.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Gates	JJLk.C1.rates._proof_1	theorem	false	false	propext
+CONST	K1Gates	JJLk.C1.rates	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Sequence	JJLk.C1.step	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Sequence	JJLk.C1.program_length	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Sequence	_private.K1Sequence.0.JJLk.C1.step_port._simp_1_2	theorem	true	false	propext
+CONST	K1Sequence	JJLk.C1.Edge	def	false	false	
+CONST	K1Sequence	JJLk.C1.port_distinct	theorem	false	false	propext
+CONST	K1Sequence	JJLk.C1.run_all	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Sequence	JJLk.C1.port	def	false	false	
+CONST	K1Sequence	JJLk.C1.run.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Sequence	JJLk.C1.program	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Sequence	JJLk.C1.port_inj	theorem	false	false	propext
+CONST	K1Sequence	JJLk.C1.run_crossing	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Sequence	JJLk.C1.program_spec	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Sequence	JJLk.C1.step_port	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Sequence	_private.K1Sequence.0.JJLk.C1.port_inj._simp_1_3	theorem	true	false	propext
+CONST	K1Sequence	JJLk.C1.step.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Sequence	JJLk.C1.run	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Sequence	JJLk.C1.run_within	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Sequence	_private.K1Sequence.0.JJLk.C1.port_distinct._simp_1_1	theorem	true	false	propext
+CONST	K1Sequence	JJLk.C1.program_mem	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Sequence	JJLk.C1.port.eq_1	theorem	false	false	
+CONST	K1Sequence	JJLk.C1.program.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Sequence	JJLk.C1.program_nodup	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Sequence	JJLk.C1.orderEdges.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Sequence	JJLk.C1.run_port	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Sequence	JJLk.C1.orderEdges	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Sequence	_private.K1Sequence.0.JJLk.C1.port_inj._simp_1_2	theorem	true	false	propext
+CONST	K1Sequence	_private.K1Sequence.0.JJLk.C1.port_inj._simp_1_4	theorem	true	false	propext
+CONST	K1Red	JJLk.C1.tag	def	false	false	
+CONST	K1Red	JJLk.C1.sigma.eq_1	theorem	false	false	propext,Quot.sound
+CONST	K1Red	JJLk.C1.sigma	def	false	false	propext,Quot.sound
+CONST	K1Red	JJLk.C1.red_input	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Red	JJLk.C1.red_left	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Red	JJLk.C1.red_right	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Red	JJLk.C1.red_at	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Red	JJLk.C1.tag._proof_1	theorem	false	false	
+CONST	K1Red	JJLk.C1.tag._proof_2	theorem	false	false	
+CONST	K1Red	JJLk.C1.tag.eq_1	theorem	false	false	
+CONST	K1Red	JJLk.C1.sigma_pull	theorem	false	false	propext,Quot.sound
+CONST	K1Red	JJLk.C1.red_image	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.rate	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.cost_inverse	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net	inductive	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.lift._proof_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.lift	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.relabel._proof_1	theorem	false	false	Quot.sound
+CONST	K6Program	JJLk.C6.Net.relabel	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.order	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.distinct	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.reindex._proof_2	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.b	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.reindex	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.enum	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.gate	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.mk.inj	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.recOn	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.noConfusion	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.inverse._proof_2	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.inverse._proof_3	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.once	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.mk.injEq	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.cost	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.reindex._proof_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.inverse	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.mk.noConfusion	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net._sizeOf_1	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.bits	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net._sizeOf_inst	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.covers	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.ctorIdx	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.lift._proof_2	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.law	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.reverse_fold	theorem	false	false	propext,Quot.sound
+CONST	K6Program	JJLk.C6.Net.mk._flat_ctor	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.inverse._proof_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.run	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.casesOn	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.mk.sizeOf_spec	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.mk	constructor	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.gates	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.valid	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.gate.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.rec	recursor	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.noConfusionType	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.coin	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Program	JJLk.C6.Net.a	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Net	JJLk.C1.sigma_push	theorem	false	false	propext,Quot.sound
+CONST	K1Net	JJLk.C1.sigmaNet_cost	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Net	JJLk.C1.sigmaNet	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Net	JJLk.C1.siteNet	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Net	JJLk.C1.sigmaNet_size	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1Net	JJLk.C1.siteNet._proof_1	theorem	false	false	propext
+CONST	K1Net	JJLk.C1.siteNet_cost	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Sides	_private.K3Sides.0.JJLk.C3.excess_pure._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	K3Sides	JJLk.C3.excess	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Sides	_private.K3Sides.0.JJLk.C3.excess_pure._proof_1_3	theorem	true	false	propext,Quot.sound
+CONST	K3Sides	_private.K3Sides.0.JJLk.C3.excess_centered._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	K3Sides	JJLk.C3.mix_counts	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Sides	JJLk.C3.mix_centered	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Sides	JJLk.C3.countOnly	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Sides	JJLk.C3.equalPull	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Sides	JJLk.C3.mix_pure	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Sides	_private.K3Sides.0.JJLk.C3.excess_pure._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K3Sides	_private.K3Sides.0.JJLk.C3.excess_centered._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K3Sides	_private.K3Sides.0.JJLk.C3.excess_pure._proof_1_4	theorem	true	false	propext,Quot.sound
+CONST	K3Sides	JJLk.C3.excess_pure	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Sides	JJLk.C3.excess_centered	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Sides	JJLk.C3.mix	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Expand	JJLk.C3.powerset_congr	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Expand	JJLk.C3.expand._proof_1	theorem	false	false	propext
+CONST	K3Expand	JJLk.C3.expand	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Expand	JJLk.C3.prodPair	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Expand	JJLk.C3.uncenter	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Expand	JJLk.C3.expand_counts	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Expand	JJLk.C3.centered	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Expand	JJLk.C3.expand_eq	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Expand	JJLk.C3.map_finsets	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Expand	JJLk.C3.prod_expand	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Expand	JJLk.C3.centered.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Lift	JJLk.C3.rightVal	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Lift	JJLk.C3.from_center	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Lift	JJLk.C3.mixed_pair	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Lift	JJLk.C3.jointWeight.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Lift	JJLk.C3.rightVal.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Lift	JJLk.C3.leftVal.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Lift	JJLk.C3.prodPair.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Lift	JJLk.C3.mix.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Lift	JJLk.C3.leftVal	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Lift	JJLk.C3.jointWeight	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Rows	JJLk.C3.row_moment	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Rows	JJLk.C3.row_counts	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Rows	JJLk.C3.rowAfter_card	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Rows	JJLk.C3.rowAfter	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Rows	JJLk.C3.val.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Rows	JJLk.C3.rowLaw	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Rows	JJLk.C3.row_test	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Rows	JJLk.C3.val	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Rows	JJLk.C3.childPerm._proof_2	theorem	false	false	propext,Quot.sound
+CONST	K3Rows	JJLk.C3.childPerm	def	false	false	propext,Quot.sound
+CONST	K3Rows	JJLk.C3.rowAfter.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Rows	_private.K3Rows.0.JJLk.C3.row_prod._simp_1_2	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K3Rows	JJLk.C3.row_prod	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Rows	JJLk.C3.childPerm._proof_1	theorem	false	false	propext,Quot.sound
+CONST	K3Rows	JJLk.C3.prod_bits	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Smooth	JJLk.C3.smooth_red	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Smooth	JJLk.C3.compare	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Smooth	JJLk.C3.smooth_forward	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Uniform	JJLk.C3.uniform_equal	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Uniform	JJLk.C3.shiftRight	def	false	false	propext,Quot.sound
+CONST	K3Uniform	JJLk.C3.pull_of_KU	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Uniform	JJLk.C3.shiftRight._proof_1	theorem	false	false	propext,Quot.sound
+CONST	K3Uniform	JJLk.C3.shiftRight._proof_2	theorem	false	false	propext,Quot.sound
+CONST	K3Forward	JJLk.C3.row_profile	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Forward	JJLk.C3.has_profile	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Forward	JJLk.C3.row_forward	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Forward	_private.K3Forward.0.JJLk.C3.row_profile._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K3Eta	JJLk.C3.pair_norm	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Eta	JJLk.C3.uniformLaw.congr_simp	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Eta	JJLk.C3.compose_child	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Eta	JJLk.C3.uniform_after	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Eta	JJLk.C3.pairMass.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Eta	JJLk.C3.eta_forward_two	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Eta	JJLk.C3.pairPerm.eq_1	theorem	false	false	propext,Quot.sound
+CONST	K3Eta	JJLk.C3.rowLaw.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Eta	JJLk.C3.row_apply	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Eta	JJLk.C3.pairMass	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Eta	JJLk.C3.pairPerm	def	false	false	propext,Quot.sound
+CONST	K3Eta	_private.K3Eta.0.JJLk.C3.pair_norm._simp_1_2	theorem	true	false	propext,Quot.sound
+CONST	K3Eta	JJLk.C3.eta_forward	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Hyper	JJLk.C4.image_sum	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Hyper	JJLk.C4.image_avg_eq	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Hyper	_private.K4Hyper.0.JJLk.C4.rectangular_count._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K4Hyper	JJLk.C4.uniform_image	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Hyper	JJLk.C4.red_right_law	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Hyper	_private.K4Hyper.0.JJLk.C4.rectangular_count._proof_1_2	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K4Hyper	JJLk.C4.rectangular_law	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Hyper	JJLk.C4.rectangular_count	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Law	JJLk.C7.mass	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Law	JJLk.C7.pgf_eval_one	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Law	JJLk.C7.pgf	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Law	JJLk.C7.law_of_negative_roots	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Law	JJLk.C7.law.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Law	JJLk.C7.hits	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Law	JJLk.C7.law	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Law	_private.K7Law.0.JJLk.C7.hyper_coeff._simp_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K7Law	JJLk.C7.hyperPoly.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Law	JJLk.C7.total	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Law	JJLk.C7.coin	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Law	JJLk.C7.law_of_factor	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Law	JJLk.C7.hyper_eval_one	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Law	JJLk.C7.pgf.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Law	JJLk.C7.mass_sum	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Law	JJLk.C7.weight.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Law	JJLk.C7.hyper_coeff	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Law	JJLk.C7.mass_nonneg	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Law	_private.K7Law.0.JJLk.C7.hyper_coeff._proof_1_3	theorem	true	false	propext,Quot.sound
+CONST	K7Law	JJLk.C7.coin.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Law	JJLk.C7.pgf_expand	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Law	JJLk.C7.total_pos	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Law	JJLk.C7.sum_weights	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Law	JJLk.C7.hyper.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Law	JJLk.C7.weight	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Law	_private.K7Law.0.JJLk.C7.total_pos._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K7Law	JJLk.C7.hyper	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Law	JJLk.C7.pgf_coeff	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Law	JJLk.C7.hyperPoly	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Rolle	JJLk.C7.card_roots_le_derivative	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Rolle	JJLk.C7.interleaved	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Rolle	_private.K7Rolle.0.JJLk.C7.card_roots_le_derivative._simp_1_2	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K7Rolle	_private.K7Rolle.0.JJLk.C7.card_roots_le_derivative._simp_1_3	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K7Rolle	JJLk.C7.poly_hasDerivAt	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Rolle	_private.K7Rolle.0.JJLk.C7.card_roots_le_derivative._simp_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K7Roots	JJLk.C7.factor_coeff	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Roots	JJLk.C7.deriv_splits	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Roots	JJLk.C7.kernel_card	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Roots	JJLk.C7.kernel_root	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Roots	_private.K7Roots.0.JJLk.C7.rodrigues._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	K7Roots	JJLk.C7.kernel_ne_zero	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Roots	_private.K7Roots.0.JJLk.C7.kernel_eval._simp_1_5	theorem	true	false	propext
+CONST	K7Roots	JJLk.C7.iter_splits	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Roots	JJLk.C7.kernel_zero	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Roots	_private.K7Roots.0.JJLk.C7.deriv_splits._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K7Roots	_private.K7Roots.0.JJLk.C7.kernel_eval._simp_1_6	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K7Roots	_private.K7Roots.0.JJLk.C7.kernel_eval._simp_1_4	theorem	true	false	propext
+CONST	K7Roots	_private.K7Roots.0.JJLk.C7.kernel_eval._simp_1_7	theorem	true	false	propext
+CONST	K7Roots	_private.K7Roots.0.JJLk.C7.kernel_eval._simp_1_2	theorem	true	false	propext
+CONST	K7Roots	_private.K7Roots.0.JJLk.C7.iter_deg._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K7Roots	_private.K7Roots.0.JJLk.C7.factor_coeff._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	K7Roots	_private.K7Roots.0.JJLk.C7.factor_coeff._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K7Roots	JJLk.C7.kernel_eval	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Roots	_private.K7Roots.0.JJLk.C7.kernel_degree._proof_1_2	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K7Roots	JJLk.C7.seed.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Roots	JJLk.C7.kernel_degree	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Roots	JJLk.C7.seed	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Roots	JJLk.C7.kernel_split	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Roots	_private.K7Roots.0.JJLk.C7.rodrigues._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K7Roots	JJLk.C7.kernel	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Roots	JJLk.C7.iter_deg	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Roots	_private.K7Roots.0.JJLk.C7.kernel_eval._simp_1_3	theorem	true	false	propext
+CONST	K7Roots	JJLk.C7.rodrigues	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Roots	JJLk.C7.hyper_eval_pos	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Roots	_private.K7Roots.0.JJLk.C7.kernel_eval._simp_1_1	theorem	true	false	propext
+CONST	K7Exist	JJLk.C7.exact_of_values	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Exist	JJLk.C7.elem_value	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Exist	JJLk.C7.values.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Exist	JJLk.C7.exact_hyper	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Exist	JJLk.C7.values_prod	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Exist	JJLk.C7.enum_values	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Exist	JJLk.C7.values	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Exist	JJLk.C7.kernel_factor	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Pair	JJLk.C7.pair_step	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Pair	_private.K7Pair.0.JJLk.C7.split_pairs._proof_1_3	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K7Pair	JJLk.C7.paired_hyper	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Pair	_private.K7Pair.0.JJLk.C7.pair_step._proof_1_2	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K7Pair	_private.K7Pair.0.JJLk.C7.pair_step._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K7Pair	JJLk.C7.seed_symmetric	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Pair	JJLk.C7.paired_values	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Pair	_private.K7Pair.0.JJLk.C7.split_pairs._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K7Pair	JJLk.C7.symmetric_roots	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Pair	JJLk.C7.values_sum	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Pair	JJLk.C7.flipP	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Pair	JJLk.C7.crossing_hyper	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Pair	JJLk.C7.split_pairs	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Pair	JJLk.C7.flipP.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Test	JJLk.C7.hits_bound	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Test	JJLk.C7.expect_fibre	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Test	JJLk.C7.crossing_expect	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Test	JJLk.C7.exact_expect	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Row	JJLk.C7.row_expect	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Row	JJLk.C7.row_law	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Couple	JJLk.C4.coupled_right	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Couple	JJLk.C4.coupled_right_law	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Serial	JJLk.C6.Net.cost_serial	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Serial	JJLk.C6.Net.serial	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Serial	JJLk.C6.Net.combine	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Serial	JJLk.C6.Net.serial._proof_2	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Serial	JJLk.C6.Net.serial._proof_3	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Serial	JJLk.C6.Net.parallel._proof_1	theorem	false	false	propext,Quot.sound
+CONST	K6Serial	JJLk.C6.Net.serial._proof_6	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Serial	JJLk.C6.Net.onRight._proof_1	theorem	false	false	propext,Quot.sound
+CONST	K6Serial	JJLk.C6.Net.cost_parallel	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Serial	JJLk.C6.Net.cost_combine	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Serial	JJLk.C6.Net.serial._proof_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Serial	JJLk.C6.Net.serial._proof_4	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Serial	JJLk.C6.Net.onLeft	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Serial	JJLk.C6.Net.combine._proof_1	theorem	false	false	propext,Quot.sound
+CONST	K6Serial	JJLk.C6.Net.onRight	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Serial	JJLk.C6.Net.onLeft._proof_1	theorem	false	false	propext,Quot.sound
+CONST	K6Serial	JJLk.C6.Net.onRight._proof_2	theorem	false	false	propext,Quot.sound
+CONST	K6Serial	JJLk.C6.Net.serial._proof_5	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Serial	JJLk.C6.Net.onLeft._proof_2	theorem	false	false	propext,Quot.sound
+CONST	K6Serial	JJLk.C6.Net.parallel	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Post	JJLk.C6.Net.twoTags	def	false	false	
+CONST	K6Post	JJLk.C6.Net.post._proof_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Post	JJLk.C6.Net.post._proof_4	theorem	false	false	
+CONST	K6Post	JJLk.C6.Net.post	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Post	JJLk.C6.Net.post._proof_5	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Post	JJLk.C6.Net.cost_child	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Post	JJLk.C6.Net.cost_post	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Post	JJLk.C6.Net.twoTags._proof_2	theorem	false	false	
+CONST	K6Post	JJLk.C6.Net.eta	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Post	JJLk.C6.Net.etaTwo	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Post	JJLk.C6.Net.cost_eta	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Post	JJLk.C6.Net.post._proof_2	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Post	JJLk.C6.Net.post._proof_3	theorem	false	false	
+CONST	K6Post	_private.K6Post.0.JJLk.C6.Net.cost_etaTwo._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K6Post	JJLk.C6.Net.etaTwo._proof_1	theorem	false	false	propext,Quot.sound
+CONST	K6Post	JJLk.C6.Net.child	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Post	JJLk.C6.Net.eta.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Post	JJLk.C6.Net.twoTags._proof_1	theorem	false	false	
+CONST	K6Post	JJLk.C6.Net.cost_etaTwo	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Post	JJLk.C6.Net.child._proof_1	theorem	false	false	propext,Quot.sound
+CONST	K6Post	_private.K6Post.0.JJLk.C6.Net.cost_eta._proof_1_2	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K6Post	JJLk.C6.Net.etaTwo._proof_2	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Post	JJLk.C6.Net.etaTwo._proof_3	theorem	false	false	propext,Quot.sound
+CONST	K7Eta	JJLk.C7.rowEquiv._proof_2	theorem	false	false	
+CONST	K7Eta	JJLk.C7.sk_transport	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Eta	JJLk.C7.rowEquiv._proof_1	theorem	false	false	
+CONST	K7Eta	JJLk.C7.ku_transport	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Eta	JJLk.C7.rowEquiv	def	false	false	
+CONST	K7Eta	JJLk.C7.rowEquiv_H	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Eta	JJLk.C7.avg_transport	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Eta	JJLk.C7.subset_transport	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Eta	JJLk.C7.eta_KU	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Eta	_private.K7Eta.0.JJLk.C7.sk_transport._simp_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K0Construct	JJLk.C0.stage_ku	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Construct	JJLk.C0.stage._proof_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Construct	JJLk.C0.build_spec	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Construct	JJLk.C0.Web	def	false	false	
+CONST	K0Construct	JJLk.C0.stage	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Construct	_private.K0Construct.0.JJLk.C0.buildNet_cost._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K0Construct	JJLk.C0.buildNet_cost	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Construct	_private.K0Construct.0.JJLk.C0.stage._simp_1	theorem	true	false	propext,Quot.sound
+CONST	K0Construct	JJLk.C0.buildNet	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Construct	JJLk.C0.stage._proof_2	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Construct	JJLk.C0.initial	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Construct	JJLk.C0.build	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Construct	JJLk.C0.red_step	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Base	JJLk.C6.boolBits	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Base	JJLk.C6.unitNet._proof_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Base	JJLk.C6.unitNet._proof_4	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Base	JJLk.C6.unitNet	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Base	JJLk.C6.pair_base	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Base	JJLk.C6.unitNet._proof_5	theorem	false	false	
+CONST	K6Base	JJLk.C6.boolBits._proof_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Base	JJLk.C6.unitNet._proof_7	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Base	JJLk.C6.boolNet._proof_5	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Base	JJLk.C6.boolNet._proof_2	theorem	false	false	
+CONST	K6Base	JJLk.C6.boolNet._proof_3	theorem	false	false	propext
+CONST	K6Base	JJLk.C6.boolNet._proof_7	theorem	false	false	propext
+CONST	K6Base	JJLk.C6.unitNet._proof_2	theorem	false	false	Quot.sound
+CONST	K6Base	JJLk.C6.unitNet._proof_3	theorem	false	false	Quot.sound
+CONST	K6Base	JJLk.C6.unitNet._proof_6	theorem	false	false	
+CONST	K6Base	JJLk.C6.boolNet._proof_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Base	JJLk.C6.boolNet._proof_4	theorem	false	false	propext
+CONST	K6Base	JJLk.C6.boolNet	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Base	JJLk.C6.empty_base	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Base	JJLk.C6.boolNet._proof_6	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Base	JJLk.C6.boolBits._proof_2	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Law	JJLk.C6.Net.cost_reindex	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Law	JJLk.C6.Net.nonneg	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Law	JJLk.C6.Net.cost_relabel	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Law	JJLk.C6.Net.norm	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Law	JJLk.C6.Net.toShuffle	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Law	JJLk.C6.Net.cost.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Law	JJLk.C6.coin.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Law	JJLk.C6.Net.cost_card	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1One	JJLk.C1.oneShuffle	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K1One	_private.K1One.0.JJLk.C1.one_chance._simp_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K1One	JJLk.C1.opposite_perm	theorem	false	false	propext,Quot.sound
+CONST	K1One	JJLk.C1.oneNet._proof_6	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1One	JJLk.C1.partner.eq_2	theorem	false	false	
+CONST	K1One	_private.K1One.0.JJLk.C1.one_chance._simp_1_3	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K1One	JJLk.C1.jump.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1One	JJLk.C1.oneShuffle._proof_2	theorem	false	false	propext
+CONST	K1One	JJLk.C1.oneShuffle._proof_3	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1One	JJLk.C1.flip_input	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1One	JJLk.C1.opposite._proof_1	theorem	false	false	propext,Quot.sound
+CONST	K1One	JJLk.C1.oneNet._proof_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1One	JJLk.C1.oneNet._proof_4	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1One	JJLk.C1.opposite._proof_2	theorem	false	false	propext,Quot.sound
+CONST	K1One	JJLk.C1.oneNet._proof_2	theorem	false	false	propext
+CONST	K1One	JJLk.C1.oneNet._proof_3	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1One	JJLk.C1.one_SK	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1One	JJLk.C1.run_matching	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1One	JJLk.C1.oneShuffle.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1One	JJLk.C1.partner.match_1	def	false	false	
+CONST	K1One	JJLk.C1.onePerm	def	false	false	propext
+CONST	K1One	JJLk.C1.opposite.eq_1	theorem	false	false	propext,Quot.sound
+CONST	K1One	JJLk.C1.oneNet.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1One	JJLk.C1.partner.eq_1	theorem	false	false	
+CONST	K1One	_private.K1One.0.JJLk.C1.one_SK._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K1One	JJLk.C1.partner	def	false	false	
+CONST	K1One	JJLk.C1.oneNet._proof_5	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1One	JJLk.C1.opposite	def	false	false	propext,Quot.sound
+CONST	K1One	_private.K1One.0.JJLk.C1.one_chance._simp_1_2	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K1One	JJLk.C1.oneNet_cost	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1One	JJLk.C1.oneNet	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K1One	JJLk.C1.one_chance	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1One	JJLk.C1.oneShuffle._proof_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1One	JJLk.C1.one	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K1One	JJLk.C1.partner_twice	theorem	false	false	propext
+CONST	K1One	JJLk.C1.jump	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K1One	JJLk.C1.onePerm.eq_1	theorem	false	false	propext
+CONST	K4Dyadic	JJLk.C4.StepCost.recOn	def	false	false	propext
+CONST	K4Dyadic	JJLk.C4.StepCost.rec	recursor	false	false	propext
+CONST	K4Dyadic	JJLk.C4.sum_steps	theorem	false	false	propext
+CONST	K4Dyadic	JJLk.C4.Dyadic	def	false	false	propext
+CONST	K4Dyadic	JJLk.C4.StepCost	inductive	false	false	propext
+CONST	K4Dyadic	JJLk.C4.StepCost.split	theorem	false	false	propext
+CONST	K4Dyadic	JJLk.C4.StepCost.mk._flat_ctor	def	false	false	propext
+CONST	K4Dyadic	_private.K4Dyadic.0.JJLk.C4.StepCost.first._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	K4Dyadic	_private.K4Dyadic.0.JJLk.C4.StepCost.first._proof_1_3	theorem	true	false	propext,Quot.sound
+CONST	K4Dyadic	JJLk.C4.StepCost.single	theorem	false	false	propext
+CONST	K4Dyadic	JJLk.C4.StepCost.pair	theorem	false	false	propext
+CONST	K4Dyadic	JJLk.C4.Dyadic.enlarge	theorem	false	false	propext
+CONST	K4Dyadic	JJLk.C4.StepCost.raise	theorem	false	false	propext,Quot.sound
+CONST	K4Dyadic	_private.K4Dyadic.0.JJLk.C4.StepCost.first._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K4Dyadic	_private.K4Dyadic.0.JJLk.C4.StepCost.first._proof_1_4	theorem	true	false	propext,Quot.sound
+CONST	K4Dyadic	JJLk.C4.StepCost.mk	constructor	false	false	propext
+CONST	K4Dyadic	JJLk.C4.StepCost.casesOn	def	false	false	propext
+CONST	K4Dyadic	JJLk.C4.StepCost.initial	theorem	false	false	propext
+CONST	K4Dyadic	JJLk.C4.StepCost.second	theorem	false	false	propext
+CONST	K4Dyadic	JJLk.C4.StepCost.finish	theorem	false	false	propext
+CONST	K4Dyadic	JJLk.C4.StepCost.first	theorem	false	false	propext,Quot.sound
+CONST	K4Order	JJLk.C4.OrderCost.recOn	def	false	false	propext
+CONST	K4Order	JJLk.C4.Depth.mk._flat_ctor	def	false	false	
+CONST	K4Order	JJLk.C4.cost_by_depth	theorem	false	false	propext,Quot.sound
+CONST	K4Order	JJLk.C4.OrderCost	inductive	false	false	propext
+CONST	K4Order	JJLk.C4.halving_depth	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Order	_private.K4Order.0.JJLk.C4.halving_depth._proof_1_4	theorem	true	false	propext,Quot.sound
+CONST	K4Order	JJLk.C4.halving_linear	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Order	JJLk.C4.halving_from_three	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Order	_private.K4Order.0.JJLk.C4.predecessor_depth._proof_1_2	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K4Order	JJLk.C4.Depth.rec	recursor	false	false	
+CONST	K4Order	JJLk.C4.OrderCost.casesOn	def	false	false	propext
+CONST	K4Order	_private.K4Order.0.JJLk.C4.cost_by_depth._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	K4Order	_private.K4Order.0.JJLk.C4.halving_depth._proof_1_3	theorem	true	false	propext,Quot.sound
+CONST	K4Order	_private.K4Order.0.JJLk.C4.halving_depth._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	K4Order	_private.K4Order.0.JJLk.C4.cost_by_depth._proof_1_3	theorem	true	false	propext,Quot.sound
+CONST	K4Order	JJLk.C4.OrderCost.mk	constructor	false	false	propext
+CONST	K4Order	JJLk.C4.OrderCost.reduce	theorem	false	false	propext
+CONST	K4Order	JJLk.C4.halving_dyadic	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Order	JJLk.C4.Depth	inductive	false	false	
+CONST	K4Order	JJLk.C4.Depth.mk	constructor	false	false	
+CONST	K4Order	JJLk.C4.Depth.reduce	theorem	false	false	
+CONST	K4Order	JJLk.C4.Depth.casesOn	def	false	false	
+CONST	K4Order	_private.K4Order.0.JJLk.C4.cost_by_depth._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K4Order	_private.K4Order.0.JJLk.C4.halving_depth._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K4Order	JJLk.C4.OrderCost.rec	recursor	false	false	propext
+CONST	K4Order	_private.K4Order.0.JJLk.C4.predecessor_depth._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K4Order	_private.K4Order.0.JJLk.C4.halving_depth._proof_1_7	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K4Order	_private.K4Order.0.JJLk.C4.dyadic_by_depth._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K4Order	JJLk.C4.dyadic_by_depth	theorem	false	false	propext,Quot.sound
+CONST	K4Order	_private.K4Order.0.JJLk.C4.halving_depth._proof_1_5	theorem	true	false	propext,Quot.sound
+CONST	K4Order	JJLk.C4.OrderCost.mk._flat_ctor	def	false	false	propext
+CONST	K4Order	_private.K4Order.0.JJLk.C4.halving_linear._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K4Order	_private.K4Order.0.JJLk.C4.halving_from_three._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K4Order	JJLk.C4.predecessor_dyadic	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Order	_private.K4Order.0.JJLk.C4.halving_depth._proof_1_6	theorem	true	false	propext,Quot.sound
+CONST	K4Order	JJLk.C4.Depth.recOn	def	false	false	
+CONST	K4Order	_private.K4Order.0.JJLk.C4.predecessor_dyadic._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K4Order	JJLk.C4.OrderCost.small	theorem	false	false	propext
+CONST	K4Order	JJLk.C4.Depth.small	theorem	false	false	
+CONST	K4Order	JJLk.C4.predecessor_depth	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Grid	_private.K4Grid.0.JJLk.C4.transfer_two._proof_1_7	theorem	true	false	propext,Quot.sound
+CONST	K4Grid	_private.K4Grid.0.JJLk.C4.Splice.loose._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K4Grid	JJLk.C4.dyadic_to_all	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Grid	_private.K4Grid.0.JJLk.C4.grid_split._proof_1_6	theorem	true	false	propext,Quot.sound
+CONST	K4Grid	_private.K4Grid.0.JJLk.C4.Splice.twice._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K4Grid	JJLk.C4.grid_split	theorem	false	false	propext,Quot.sound
+CONST	K4Grid	_private.K4Grid.0.JJLk.C4.grid_split._proof_1_8	theorem	true	false	propext,Quot.sound
+CONST	K4Grid	JJLk.C4.Splice.loose	theorem	false	false	propext,Quot.sound
+CONST	K4Grid	JJLk.C4.Splice	def	false	false	
+CONST	K4Grid	_private.K4Grid.0.JJLk.C4.grid_split._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K4Grid	_private.K4Grid.0.JJLk.C4.absorb._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K4Grid	_private.K4Grid.0.JJLk.C4.transfer_two._proof_1_5	theorem	true	false	propext,Quot.sound
+CONST	K4Grid	_private.K4Grid.0.JJLk.C4.grid_split._proof_1_7	theorem	true	false	propext,Quot.sound
+CONST	K4Grid	_private.K4Grid.0.JJLk.C4.triple._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K4Grid	_private.K4Grid.0.JJLk.C4.transfer_two._proof_1_6	theorem	true	false	propext,Quot.sound
+CONST	K4Grid	JJLk.C4.grid_balance	theorem	false	false	propext,Quot.sound
+CONST	K4Grid	_private.K4Grid.0.JJLk.C4.transfer_two._proof_1_8	theorem	true	false	propext,Quot.sound
+CONST	K4Grid	JJLk.C4.transfer_two	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Grid	_private.K4Grid.0.JJLk.C4.grid_balance._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K4Grid	_private.K4Grid.0.JJLk.C4.transfer_two._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K4Grid	_private.K4Grid.0.JJLk.C4.transfer_two._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	K4Grid	_private.K4Grid.0.JJLk.C4.transfer_two._proof_1_3	theorem	true	false	propext,Quot.sound
+CONST	K4Grid	_private.K4Grid.0.JJLk.C4.grid_split._proof_1_4	theorem	true	false	propext,Quot.sound
+CONST	K4Grid	JJLk.C4.absorb	theorem	false	false	propext,Quot.sound
+CONST	K4Grid	_private.K4Grid.0.JJLk.C4.transfer_two._proof_1_10	theorem	true	false	propext,Quot.sound
+CONST	K4Grid	_private.K4Grid.0.JJLk.C4.transfer_two._proof_1_9	theorem	true	false	propext,Quot.sound
+CONST	K4Grid	_private.K4Grid.0.JJLk.C4.triple._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	K4Grid	JJLk.C4.Splice.twice	theorem	false	false	propext,Quot.sound
+CONST	K4Grid	_private.K4Grid.0.JJLk.C4.grid_split._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	K4Grid	_private.K4Grid.0.JJLk.C4.grid_split._proof_1_3	theorem	true	false	propext,Quot.sound
+CONST	K4Grid	_private.K4Grid.0.JJLk.C4.transfer_two._proof_1_4	theorem	true	false	propext,Quot.sound
+CONST	K4Grid	JJLk.C4.SpliceTwo	def	false	false	
+CONST	K4Grid	JJLk.C4.triple	theorem	false	false	propext,Quot.sound
+CONST	K4Grid	_private.K4Grid.0.JJLk.C4.grid_split._proof_1_9	theorem	true	false	propext,Quot.sound
+CONST	K4Grid	_private.K4Grid.0.JJLk.C4.transfer_two._proof_1_11	theorem	true	false	propext,Quot.sound
+CONST	K4Grid	JJLk.C4.doubled_to_all	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Grid	_private.K4Grid.0.JJLk.C4.grid_split._proof_1_5	theorem	true	false	propext,Quot.sound
+CONST	K4Main	_private.K4Main.0.JJLk.C4.baseline._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	K4Main	JJLk.C4.baseline	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Main	JJLk.C4.FirstCost.mk._flat_ctor	def	false	false	propext
+CONST	K4Main	JJLk.C4.with_three	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Main	JJLk.C4.FirstCost.casesOn	def	false	false	propext
+CONST	K4Main	JJLk.C4.FirstCost.mk	constructor	false	false	propext
+CONST	K4Main	_private.K4Main.0.JJLk.C4.FirstCost.dyadic._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K4Main	_private.K4Main.0.JJLk.C4.halving_all._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K4Main	JJLk.C4.FirstCost.rec	recursor	false	false	propext
+CONST	K4Main	JJLk.C4.FirstCost.dyadic	theorem	false	false	propext,Quot.sound
+CONST	K4Main	JJLk.C4.halving_all	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Main	JJLk.C4.FirstCost	inductive	false	false	propext
+CONST	K4Main	JJLk.C4.fixed_order	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Main	_private.K4Main.0.JJLk.C4.with_three._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K4Main	_private.K4Main.0.JJLk.C4.baseline._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K4Main	JJLk.C4.FirstCost.recOn	def	false	false	propext
+CONST	K4Main	JJLk.C4.order_one	theorem	false	false	propext,Quot.sound
+CONST	K4Main	JJLk.C4.FirstCost.matchings	theorem	false	false	propext
+CONST	K4Main	_private.K4Main.0.JJLk.C4.order_one._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K4Main	JJLk.C4.FirstCost.one	theorem	false	false	propext
+CONST	K4Sharp	JJLk.C4.UniformCost.mk._flat_ctor	def	false	false	propext
+CONST	K4Sharp	JJLk.C4.FirstCost.twice	theorem	false	false	propext,Quot.sound
+CONST	K4Sharp	_private.K4Sharp.0.JJLk.C4.from_first._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K4Sharp	JJLk.C4.StepCost.stable	theorem	false	false	propext,Quot.sound
+CONST	K4Sharp	_private.K4Sharp.0.JJLk.C4.uniform_all._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K4Sharp	JJLk.C4.StepCost.stable_first	theorem	false	false	propext,Quot.sound
+CONST	K4Sharp	_private.K4Sharp.0.JJLk.C4.StepCost.stable._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K4Sharp	_private.K4Sharp.0.JJLk.C4.power_gap._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K4Sharp	JJLk.C4.sharp_halving	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Sharp	_private.K4Sharp.0.JJLk.C4.uniform_by_depth._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	K4Sharp	_private.K4Sharp.0.JJLk.C4.uniform_by_depth._proof_1_3	theorem	true	false	propext,Quot.sound
+CONST	K4Sharp	JJLk.C4.UniformCost.rec	recursor	false	false	propext
+CONST	K4Sharp	_private.K4Sharp.0.JJLk.C4.joint_gap._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	K4Sharp	JJLk.C4.sharp_predecessor	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Sharp	JJLk.C4.UniformCost.mk	constructor	false	false	propext
+CONST	K4Sharp	JJLk.C4.UniformCost	inductive	false	false	propext
+CONST	K4Sharp	JJLk.C4.UniformCost.step	theorem	false	false	propext
+CONST	K4Sharp	_private.K4Sharp.0.JJLk.C4.FirstCost.twice._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K4Sharp	JJLk.C4.UniformCost.casesOn	def	false	false	propext
+CONST	K4Sharp	_private.K4Sharp.0.JJLk.C4.joint_gap._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K4Sharp	JJLk.C4.UniformCost.start	theorem	false	false	propext
+CONST	K4Sharp	_private.K4Sharp.0.JJLk.C4.uniform_by_depth._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K4Sharp	JJLk.C4.power_gap	theorem	false	false	propext,Quot.sound
+CONST	K4Sharp	_private.K4Sharp.0.JJLk.C4.StepCost.stable_first._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K4Sharp	_private.K4Sharp.0.JJLk.C4.power_gap._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	K4Sharp	JJLk.C4.UniformCost.fee	theorem	false	false	propext
+CONST	K4Sharp	JJLk.C4.from_first	theorem	false	false	propext,Quot.sound
+CONST	K4Sharp	JJLk.C4.UniformCost.pair	theorem	false	false	propext
+CONST	K4Sharp	JJLk.C4.joint_gap	theorem	false	false	propext,Quot.sound
+CONST	K4Sharp	JJLk.C4.uniform_by_depth	theorem	false	false	propext,Quot.sound
+CONST	K4Sharp	JJLk.C4.UniformCost.recOn	def	false	false	propext
+CONST	K4Sharp	_private.K4Sharp.0.JJLk.C4.sharp_predecessor._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K4Sharp	JJLk.C4.uniform_all	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Cost	JJLk.C0.ordered.as_red	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Cost	JJLk.C0.ordered.pair	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Cost	JJLk.C0.ordered.of_card	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Cost	_private.K0Cost.0.JJLk.C0.ordered.as_red._simp_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K0Cost	_private.K0Cost.0.JJLk.C0.red.step._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K0Cost	JJLk.C0.ordered.move	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Cost	JJLk.C0.left_card	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Cost	JJLk.C0.red	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Cost	JJLk.C0.ordered.join	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Cost	JJLk.C0.red.step	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Cost	JJLk.C0.ordered	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Cost	JJLk.C0.ordered.up	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Cost	JJLk.C0.ordered.unit	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Cost	JJLk.C0.red.of_card	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Cost	JJLk.C0.red.move	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Cost	_private.K0Cost.0.JJLk.C0.ordered.join._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K4Binomial	_private.K4Binomial.0.JJLk.C4.edge_zero._proof_1_4	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K4Binomial	_private.K4Binomial.0.JJLk.C4.bin_dyadic._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	K4Binomial	_private.K4Binomial.0.JJLk.C4.bin_dyadic._proof_1_3	theorem	true	false	propext,Quot.sound
+CONST	K4Binomial	JJLk.C4.edge.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Binomial	JJLk.C4.bin_dyadic	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Binomial	JJLk.C4.edge	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Binomial	JJLk.C4.edge_zero	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Binomial	_private.K4Binomial.0.JJLk.C4.edge_zero._proof_1_3	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K4Binomial	JJLk.C4.ShortStep.casesOn	def	false	false	propext
+CONST	K4Binomial	JJLk.C4.ShortStep.initial	theorem	false	false	propext
+CONST	K4Binomial	JJLk.C4.ShortStep.pair	theorem	false	false	propext
+CONST	K4Binomial	JJLk.C4.ShortStep.raise	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Binomial	JJLk.C4.ShortStep.mk._flat_ctor	def	false	false	propext
+CONST	K4Binomial	JJLk.C4.edge_up	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Binomial	JJLk.C4.score.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Binomial	JJLk.C4.ShortStep.finish	theorem	false	false	propext
+CONST	K4Binomial	JJLk.C4.ShortStep.first	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Binomial	JJLk.C4.score	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Binomial	_private.K4Binomial.0.JJLk.C4.edgeTerm_change._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K4Binomial	_private.K4Binomial.0.JJLk.C4.edgeTerm_change._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	K4Binomial	_private.K4Binomial.0.JJLk.C4.edgeTerm_change._proof_1_3	theorem	true	false	propext,Quot.sound
+CONST	K4Binomial	JJLk.C4.scoreTerm_change	theorem	false	false	propext,Quot.sound
+CONST	K4Binomial	JJLk.C4.score_strict	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Binomial	JJLk.C4.edgeTerm_change	theorem	false	false	propext,Quot.sound
+CONST	K4Binomial	JJLk.C4.ShortStep.mk	constructor	false	false	propext
+CONST	K4Binomial	JJLk.C4.edge_succ	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Binomial	JJLk.C4.score_up	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Binomial	JJLk.C4.score_succ	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Binomial	JJLk.C4.BinCost	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Binomial	JJLk.C4.edgeTerm.eq_1	theorem	false	false	
+CONST	K4Binomial	_private.K4Binomial.0.JJLk.C4.edge_succ._proof_1_4	theorem	true	false	propext,Quot.sound
+CONST	K4Binomial	JJLk.C4.ShortStep.rec	recursor	false	false	propext
+CONST	K4Binomial	JJLk.C4.scoreTerm	def	false	false	
+CONST	K4Binomial	_private.K4Binomial.0.JJLk.C4.score_strict._proof_1_4	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K4Binomial	JJLk.C4.ShortStep	inductive	false	false	propext
+CONST	K4Binomial	_private.K4Binomial.0.JJLk.C4.ShortStep.first._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K4Binomial	JJLk.C4.edgeTerm	def	false	false	
+CONST	K4Binomial	JJLk.C4.ShortStep.split	theorem	false	false	propext
+CONST	K4Binomial	_private.K4Binomial.0.JJLk.C4.bin_dyadic._proof_1_4	theorem	true	false	propext,Quot.sound
+CONST	K4Binomial	_private.K4Binomial.0.JJLk.C4.edge_succ._proof_1_5	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K4Binomial	_private.K4Binomial.0.JJLk.C4.score_succ._proof_1_3	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K4Binomial	_private.K4Binomial.0.JJLk.C4.score_strict._proof_1_2	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K4Binomial	_private.K4Binomial.0.JJLk.C4.score_strict._proof_1_3	theorem	true	false	propext,Quot.sound
+CONST	K4Binomial	JJLk.C4.ShortStep.recOn	def	false	false	propext
+CONST	K4Binomial	_private.K4Binomial.0.JJLk.C4.scoreTerm_change._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K4Binomial	_private.K4Binomial.0.JJLk.C4.score_strict._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K4Tail	JJLk.C4.scored_triple	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Tail	JJLk.C4.scored_balance	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Tail	_private.K4Tail.0.JJLk.C4.scored_transfer._proof_1_4	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K4Tail	_private.K4Tail.0.JJLk.C4.score_le_tail._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K4Tail	JJLk.C4.bin_tail	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Tail	_private.K4Tail.0.JJLk.C4.scored_transfer._proof_1_9	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K4Tail	_private.K4Tail.0.JJLk.C4.scored_transfer._proof_1_10	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K4Tail	_private.K4Tail.0.JJLk.C4.scored_transfer._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	K4Tail	_private.K4Tail.0.JJLk.C4.scored_transfer._proof_1_3	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K4Tail	_private.K4Tail.0.JJLk.C4.scored_transfer._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K4Tail	_private.K4Tail.0.JJLk.C4.scored_transfer._proof_1_8	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K4Tail	_private.K4Tail.0.JJLk.C4.scored_transfer._proof_1_6	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K4Tail	JJLk.C4.Scored	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Tail	JJLk.C4.score_le_tail	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Tail	_private.K4Tail.0.JJLk.C4.scored_transfer._proof_1_5	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K4Tail	JJLk.C4.scoreTerm.eq_1	theorem	false	false	
+CONST	K4Tail	_private.K4Tail.0.JJLk.C4.score_le_tail._proof_1_3	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K4Tail	JJLk.C4.scored_transfer	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Tail	JJLk.C4.absorb_score	theorem	false	false	propext
+CONST	K4Tail	_private.K4Tail.0.JJLk.C4.scored_transfer._proof_1_7	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K4Tail	_private.K4Tail.0.JJLk.C4.score_le_tail._proof_1_4	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K4Tail	_private.K4Tail.0.JJLk.C4.scored_triple._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K4Tail	_private.K4Tail.0.JJLk.C4.scored_balance._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K4Tail	_private.K4Tail.0.JJLk.C4.scored_triple._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	K4Tail	JJLk.C4.bin_all	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3RectCore	_private.K3RectCore.0.JJLk.C3.rect_test._simp_1_3	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K3RectCore	JJLk.C3.rectEval.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3RectCore	JJLk.C3.rect_product	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3RectCore	_private.K3RectCore.0.JJLk.C3.rect_test._simp_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K3RectCore	JJLk.C3.rect_test	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3RectCore	JJLk.C3.rect_factor	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3RectCore	_private.K3RectCore.0.JJLk.C3.rect_factor._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K3RectCore	JJLk.C3.rectEval	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K3RectCore	_private.K3RectCore.0.JJLk.C3.rect_test._simp_1_2	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K3RectCore	_private.K3RectCore.0.JJLk.C3.rect_test._simp_1_4	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K3RectCore	JJLk.C3.rect_stationary	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3RectCore	JJLk.C3.rectKernel	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K3RectCore	_private.K3RectCore.0.JJLk.C3.rect_factor._proof_1_2	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K3RectCore	_private.K3RectCore.0.JJLk.C3.rect_factor._proof_1_3	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K3RectCore	JJLk.C3.rightCount	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K3RectCore	JJLk.C3.rect_split	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3RectCore	JJLk.C3.rectEval.congr_simp	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Rect	JJLk.C6.Net.cost_rectPost	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Rect	JJLk.C6.Net.rectPost._proof_5	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Rect	JJLk.C6.rectPost._proof_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Rect	JJLk.C6.rectPost	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Rect	JJLk.C6.rectKU._proof_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Rect	JJLk.C6.Net.rectPost	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Rect	JJLk.C6.Net.cost_rectKU	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Rect	_private.K6Rect.0.JJLk.C6.rectPost._simp_1	theorem	true	false	propext,Quot.sound
+CONST	K6Rect	JJLk.C6.rectKU	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Rect	JJLk.C6.rectPost._proof_2	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Rect	JJLk.C6.Net.rectPost._proof_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Rect	JJLk.C6.Net.rectPost._proof_4	theorem	false	false	
+CONST	K6Rect	JJLk.C6.rect_step	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Rect	JJLk.C6.rectKU._proof_2	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Rect	JJLk.C6.Net.rectKU	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Rect	JJLk.C6.rectPost.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Rect	JJLk.C6.rectKU_spec	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Rect	JJLk.C6.Net.rectPost._proof_2	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K6Rect	JJLk.C6.Net.rectPost._proof_3	theorem	false	false	
+CONST	K6Rect	_private.K6Rect.0.JJLk.C6.rect_step._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K3Rect	JJLk.C3.rect_general	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Rect	JJLk.C3.rightCount.congr_simp	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Rect	JJLk.C3.rectKernel.congr_simp	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Rect	JJLk.C3.rect_average	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K3Rect	JJLk.C3.rectangular	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Cross	JJLk.C7.rectP._sunfold	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Cross	JJLk.C7.rectNet._proof_2	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Cross	JJLk.C7.rectNet._proof_3	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Cross	_private.K7Cross.0.JJLk.C7.rectangular._proof_1_4	theorem	true	false	propext,Quot.sound
+CONST	K7Cross	JJLk.C7.hits.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Cross	JJLk.C7.runP	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Cross	JJLk.C7.rectP.match_1	def	false	false	
+CONST	K7Cross	JJLk.C7.gateP	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Cross	JJLk.C7.rectP.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Cross	JJLk.C7.rectP.congr_simp	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Cross	JJLk.C7.gateP.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Cross	JJLk.C7.total.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Cross	JJLk.C7.rectShuffle	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Cross	JJLk.C7.rectNet._proof_1	theorem	false	false	propext
+CONST	K7Cross	JJLk.C7.rectNet._proof_4	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Cross	JJLk.C7.rectP	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Cross	JJLk.C7.rectangular	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Cross	JJLk.C7.rectShuffle._proof_2	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Cross	JJLk.C7.rectP.eq_2	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Cross	JJLk.C7.countP	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Cross	JJLk.C7.rectNet.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Cross	JJLk.C7.invP	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Cross	JJLk.C7.rectNet._proof_5	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Cross	JJLk.C7.rectP._f	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Cross	JJLk.C7.rectShuffle._proof_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Cross	JJLk.C7.rectNet	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K7Cross	JJLk.C7.rectShuffle.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Min	JJLk.C0.U_first	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Min	JJLk.C0.least_spec	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Min	_private.K0Min.0.JJLk.C0.ordered.splice._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K0Min	_private.K0Min.0.JJLk.C0.long_step._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K0Min	JJLk.C0.least_le	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Min	JJLk.C0.U	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Min	_private.K0Min.0.JJLk.C0.S_double._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	K0Min	JJLk.C0.S_single	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Min	JJLk.C0.ordered.splice	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Min	JJLk.C0.long_step	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Min	JJLk.C0.least	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Min	JJLk.C0.S_spec	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Min	JJLk.C0.S_pair	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Min	JJLk.C0.H	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Min	JJLk.C0.U_double	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Min	_private.K0Min.0.JJLk.C0.S_spec._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K0Min	JJLk.C0.short_step	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Min	_private.K0Min.0.JJLk.C0.S_double._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K0Min	JJLk.C0.U_splice	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Min	JJLk.C0.S_double	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Min	JJLk.C0.U_one	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Min	_private.K0Min.0.JJLk.C0.ordered.splice._proof_1_3	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	K0Min	_private.K0Min.0.JJLk.C0.ordered.splice._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	K0Min	JJLk.C0.S	def	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Min	JJLk.C0.U_spec	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Min	_private.K0Min.0.JJLk.C0.U_double._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K0Min	_private.K0Min.0.JJLk.C0.U_spec._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	K0Min	_private.K0Min.0.JJLk.C0.U_spec._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K0Min	JJLk.C0.S_twice	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Weight	_private.K4Weight.0.JJLk.C4.entropy_optimal._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K4Weight	_private.K4Weight.0.JJLk.C4.weight_mono._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	K4Weight	JJLk.C4.entropy_optimal	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Weight	JJLk.C4.weighted_tail	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Weight	_private.K4Weight.0.JJLk.C4.weight_mono._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	K4Weight	_private.K4Weight.0.JJLk.C4.entropy_optimal._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	K4Weight	JJLk.C4.entropy_cost	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K4Weight	JJLk.C4.weight_mono	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Main	JJLk.C0.direct_bits	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Main	JJLk.C0.dyadic_bound	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Main	JJLk.C0.binomial_bound	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Main	JJLk.C0.polylog_bound	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Main	JJLk.C0.entropy_bound	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	K0Main	JJLk.C0.all_orders	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	ExactQuestion	JJLk.C0.event	def	false	false	propext,Classical.choice,Quot.sound
+CONST	ExactQuestion	JJLk.C0.question_four_two	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	ExactQuestion	JJLk.C0.event_exact	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	ExactQuestion	_private.ExactQuestion.0.JJLk.C0.polylog_little._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	ExactQuestion	JJLk.C0.polylog_little	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	ExactQuestion	_private.ExactQuestion.0.JJLk.C0.question_four_two._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	ExactQuestion	JJLk.C0.event_sum	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	ExactQuestion	_private.ExactQuestion.0.JJLk.C0.event_exact._simp_1_1	theorem	true	false	propext,Quot.sound
+CONST	ExactQuestion	JJLk.C0.event.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	ExactQuestion	JJLk.C0.event_same	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	ExactQuestion	JJLk.C0.event.congr_simp	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBase	JJLk.Pair.Prog.next	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBase	JJLk.Pair.Prog.noConfusionType	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBase	JJLk.Pair.Prog.σ	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBase	JJLk.Pair.Prog.cost	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBase	JJLk.Pair.Prog.one	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBase	JJLk.Pair.Prog.mk.noConfusion	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBase	JJLk.Pair.Prog.push	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBase	JJLk.Pair.Prog.mk.sizeOf_spec	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBase	JJLk.Pair.Prog.w	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBase	JJLk.Pair.Prog.inv	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBase	JJLk.Pair.Prog.net	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBase	JJLk.Pair.Prog.rec	recursor	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBase	JJLk.Pair.Prog.mk.inj	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBase	JJLk.Pair.Prog.Ω	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBase	JJLk.Pair.Prog.One	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBase	JJLk.Pair.Prog.cast	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBase	JJLk.Pair.Prog.recOn	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBase	JJLk.Pair.Prog.cast._proof_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBase	JJLk.Pair.Prog.Two	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBase	JJLk.Pair.Prog.noConfusion	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBase	JJLk.Pair.Prog.mk.injEq	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBase	JJLk.Pair.Prog.two	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBase	JJLk.Pair.Prog._sizeOf_1	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBase	JJLk.Pair.Prog.fin	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBase	JJLk.Pair.Prog.next._proof_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBase	JJLk.Pair.Prog.ctorIdx	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBase	JJLk.Pair.Prog._sizeOf_inst	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBase	JJLk.Pair.Prog	inductive	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBase	JJLk.Pair.Prog.mk._flat_ctor	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBase	JJLk.Pair.Prog.casesOn	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBase	JJLk.Pair.Prog.mk	constructor	false	false	propext,Classical.choice,Quot.sound
+CONST	JPAlgebra	JJLk.Pair.Prog.next_push	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPAlgebra	JJLk.Pair.Prog.cast_push	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPAlgebra	JJLk.Pair.Prog.cast.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPAlgebra	JJLk.Pair.Prog.next_two_push	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPAlgebra	JJLk.Pair.Prog.one.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPAlgebra	JJLk.Pair.Prog.push_eq_sum	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPAlgebra	JJLk.Pair.Prog.cast_two	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPAlgebra	JJLk.Pair.Prog.next.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPAlgebra	JJLk.Pair.Prog.next_one	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPAlgebra	JJLk.Pair.Prog.push.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPAlgebra	JJLk.Pair.Prog.cast_cost	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPAlgebra	JJLk.Pair.Prog.next_two	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPAlgebra	JJLk.Pair.Prog.next_cost	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPAlgebra	JJLk.Pair.Prog.cast_one	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPAlgebra	JJLk.Pair.Prog.two.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlock	JJLk.Pair.RowBlock.bits._proof_4	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlock	JJLk.Pair.RowBlock.perm	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlock	JJLk.Pair.RowBlock.bits._proof_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlock	JJLk.Pair.RowBlock.net	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlock	JJLk.Pair.rows_cost	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlock	JJLk.Pair.RowBlock.a	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlock	JJLk.Pair.RowBlock.perm._proof_2	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlock	JJLk.Pair.RowBlock.net._proof_2	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlock	JJLk.Pair.RowBlock.net._proof_3	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlock	JJLk.Pair.RowBlock.bits	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlock	JJLk.Pair.RowBlock.run_here	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlock	JJLk.Pair.RowBlock.net._proof_5	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlock	JJLk.Pair.RowBlock.batch	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlock	JJLk.Pair.rows_symm_apply	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlock	JJLk.Pair.Prog.cost.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlock	JJLk.Pair.RowBlock.step	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlock	JJLk.Pair.RowBlock.net._proof_7	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlock	JJLk.Pair.rows_apply	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlock	JJLk.Pair.RowBlock.Gate	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlock	JJLk.Pair.RowBlock.step.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlock	JJLk.Pair.rows	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlock	JJLk.Pair.RowBlock.perm._proof_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlock	JJLk.Pair.RowBlock.net._proof_4	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlock	JJLk.Pair.RowBlock.net._proof_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlock	_private.JPBlock.0.JJLk.Pair.RowBlock.bits.match_2	def	true	false	propext,Classical.choice,Quot.sound
+CONST	JPBlock	JJLk.Pair.RowBlock.weight	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlock	JJLk.Pair.RowBlock.Sample	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlock	JJLk.Pair.RowBlock.nodup	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlock	JJLk.Pair.RowBlock.run	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlock	JJLk.Pair.RowBlock.run_other	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlock	JJLk.Pair.RowBlock.net._proof_6	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlock	JJLk.Pair.RowBlock.b	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlockLaw	JJLk.Pair.RowBlock.prod_slot	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlockLaw	JJLk.Pair.rows_expect	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlockLaw	JJLk.Pair.rows_two_same	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlockLaw	JJLk.Pair.rows_expect_prod	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlockLaw	JJLk.Pair.RowBlock.slot	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlockLaw	JJLk.Pair.rows_expect_mul	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlockLaw	JJLk.Pair.rows_two_ne	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlockLaw	JJLk.Pair.rows_one	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlockLaw	JJLk.Pair.rows_one_ne	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlockLaw	JJLk.Pair.rows_push_same	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlockLaw	JJLk.Pair.RowBlock.slot.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlockLaw	JJLk.Pair.rows_two_diff	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlockLaw	JJLk.Pair.RowBlock.expect_slot_other	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlockLaw	JJLk.Pair.RowBlock.prod_expect_slot	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JGLocal	JJLk.Pair.Prepare.independent_push	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JGLocal	JJLk.Pair.Prepare.turn.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JGLocal	JJLk.Pair.Prepare.turn	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JGLocal	JJLk.Pair.Prepare.local_push	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JGLocal	JJLk.Pair.Prepare.common_push	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JGLocal	_private.JGLocal.0.JJLk.Pair.Prepare.local_push.match_1_1	def	true	false	propext,Classical.choice,Quot.sound
+CONST	JGLocal	JJLk.Pair.Prepare.turn_two	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JGColumns	JJLk.Pair.Prepare.collision_zero	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JGColumns	JJLk.Pair.Prepare.columns	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JGRows	JJLk.Pair.Prepare.vertical	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JGRows	JJLk.Pair.Prepare.column_sum	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JGRows	JJLk.Pair.Prepare.horizontal	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JGPrepare	JJLk.Pair.prepare_pairs	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JCDet	JJLk.Pair.Prog.Realizes	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JCDet	_private.JCDet.0.JJLk.Pair.Prog.forceSwap_realizes	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JCDet	_private.JCDet.0.JJLk.Pair.Prog.noGates._proof_5	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JCDet	_private.JCDet.0.JJLk.Pair.Prog.noGates._proof_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JCDet	_private.JCDet.0.JJLk.Pair.Prog.noGates._proof_4	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JCDet	_private.JCDet.0.JJLk.Pair.Prog.forceSwap._proof_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JCDet	_private.JCDet.0.JJLk.Pair.Prog.forceSwap._proof_4	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JCDet	JJLk.Pair.Prog.Realizes.expect	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JCDet	JJLk.Pair.Prog.Realizes.next	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JCDet	JJLk.Pair.Prog.exists_realizes	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JCDet	JJLk.Pair.Prog.Realizes.next_two	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JCDet	_private.JCDet.0.JJLk.Pair.Prog.forceSwap	def	true	false	propext,Classical.choice,Quot.sound
+CONST	JCDet	_private.JCDet.0.JJLk.Pair.Prog.realizes_on	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JCDet	JJLk.Pair.Prog.Realizes.next_one	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JCDet	_private.JCDet.0.JJLk.Pair.Prog.forceSwap._proof_2	theorem	true	false	propext
+CONST	JCDet	_private.JCDet.0.JJLk.Pair.Prog.forceSwap._proof_3	theorem	true	false	propext,Quot.sound
+CONST	JCDet	_private.JCDet.0.JJLk.Pair.Prog.noGates._proof_2	theorem	true	false	
+CONST	JCDet	_private.JCDet.0.JJLk.Pair.Prog.noGates._proof_3	theorem	true	false	
+CONST	JCDet	_private.JCDet.0.JJLk.Pair.Prog.noGates	def	true	false	propext,Classical.choice,Quot.sound
+CONST	JCDet	_private.JCDet.0.JJLk.Pair.Prog.forceSwap._proof_5	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JFSharp	JJLk.Pair.Sharp	def	false	false	Quot.sound
+CONST	JFSharp	_private.JFSharp.0.JJLk.Pair.Sharp.symm._simp_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JFSharp	_private.JFSharp.0.JJLk.Pair.Sharp.sum_one._simp_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JFSharp	JJLk.Pair.Sharp.sum_pair	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JFSharp	JJLk.Pair.Sharp.symm	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JFSharp	JJLk.Pair.Sharp.sum_one	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JFSharp	_private.JFSharp.0.JJLk.Pair.Sharp.symm._simp_1_2	theorem	true	false	propext
+CONST	JCColumns	_private.JCColumns.0.JJLk.Pair.sum_batches	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JCColumns	JJLk.Pair.exists_columns	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JCColumns	_private.JCColumns.0.JJLk.Pair.exists_columns._proof_1_2	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JCColumns	_private.JCColumns.0.JJLk.Pair.exists_columns._proof_1_3	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JCColumns	_private.JCColumns.0.JJLk.Pair.exists_columns._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JCColumns	JJLk.Pair.Sharp.sum_batch	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JDEvent	JJLk.Pair.prog_two_of_ku	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JDEvent	JJLk.Pair.Event.two	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JDEvent	JJLk.Pair.Event.atOne	def	false	false	
+CONST	JDEvent	JJLk.Pair.Event.atPair.congr_simp	theorem	false	false	propext
+CONST	JDEvent	JJLk.Pair.Event.one	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JDEvent	JJLk.Pair.prog_one_of_ku	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JDEvent	JJLk.Pair.Event.atPair._proof_1	theorem	false	false	propext
+CONST	JDEvent	JJLk.Pair.Event.atPair	def	false	false	propext
+CONST	JDKU	JJLk.Pair.prog_two_test	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JDKU	JJLk.Pair.prog_ku_of_two	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JDKU	JJLk.Pair.prog_one_of_two	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JDProg	JJLk.Pair.prog_one	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JDProg	JJLk.Pair.two_dyadic	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JDProg	JJLk.Pair.prog_bound	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JDProg	JJLk.Pair.prog_at_cost	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JDProg	JJLk.Pair.prog_two	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JDProg	JJLk.Pair.two_bound	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JDProg	_private.JDProg.0.JJLk.Pair.two_dyadic._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JDProg	_private.JDProg.0.JJLk.Pair.prog_two._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JDProg	JJLk.Pair.two_dyadic_twice	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JDProg	JJLk.Pair.one_dyadic	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JZFront	JJLk.Pair.prepare_bound	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JZFront	_private.JZFront.0.JJLk.Pair.prepare_bound._proof_1_2	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JZFront	_private.JZFront.0.JJLk.Pair.prepare_bound._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JESpec	JJLk.Pair.blockMass	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JESpec	JJLk.Pair.stripe	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JEMass	JJLk.Pair.blockMass.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JEMass	JJLk.Pair.blockMass_diag	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JEMass	_private.JEMass.0.JJLk.Pair.stripe_symm._simp_1_2	theorem	true	false	propext
+CONST	JEMass	JJLk.Pair.sum_push_stripe	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JEMass	JJLk.Pair.sum_stripe	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JEMass	JJLk.Pair.sum_blockMass	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JEMass	JJLk.Pair.stripe.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JEMass	JJLk.Pair.stripe_symm	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JEMass	JJLk.Pair.push_stripe_symm	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JEMass	JJLk.Pair.push_stripe_diag	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JTCore	JJLk.Pair.Batch.idle_mass	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JTCore	JJLk.Pair.Batch.full_mass	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JTCore	JJLk.Pair.Batch.idle._proof_2	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JTCore	JJLk.Pair.Batch.idle._proof_3	theorem	false	false	
+CONST	JTCore	JJLk.Pair.Batch.idle._proof_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JTCore	JJLk.Pair.Batch.idle._proof_4	theorem	false	false	Quot.sound
+CONST	JTCore	JJLk.Pair.Batch.idle	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JTCore	JJLk.Pair.Batch.idle._proof_5	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JTCore	JJLk.Pair.Batch.turn	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JTCore	JJLk.Pair.Batch.idle._proof_7	theorem	false	false	
+CONST	JTCore	JJLk.Pair.Batch.idle_cost	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JTCore	JJLk.Pair.Batch.turn_mass	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JTCore	_private.JTCore.0.JJLk.Pair.Batch.full_mass._simp_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JTCore	JJLk.Pair.Batch.turn_cost	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JTCore	JJLk.Pair.Batch.idle._proof_6	theorem	false	false	
+CONST	JTCore	JJLk.Pair.Batch.turn_push	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JTCore	JJLk.Pair.Batch.idle_push	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JASpec	JJLk.Pair.Swaps.uuSame	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JASpec	JJLk.Pair.Swaps.cost	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JASpec	JJLk.Pair.Swaps.vOne	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JASpec	JJLk.Pair.Swaps.fixed	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JASpec	JJLk.Pair.Swaps.recOn	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JASpec	JJLk.Pair.Swaps.symm	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JASpec	JJLk.Pair.Swaps.uu	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JASpec	JJLk.Pair.Swaps.vvSame	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JASpec	JJLk.Pair.Swaps.rec	recursor	false	false	propext,Classical.choice,Quot.sound
+CONST	JASpec	JJLk.Pair.Swaps.uOne	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JASpec	JJLk.Pair.Swaps	inductive	false	false	propext,Classical.choice,Quot.sound
+CONST	JASpec	JJLk.Pair.Swaps.uv	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JASpec	JJLk.Pair.Swaps.casesOn	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JASpec	JJLk.Pair.Swaps.vv	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JASpec	JJLk.Pair.Swaps.mk._flat_ctor	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JASpec	JJLk.Pair.Swaps.uvSame	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JASpec	JJLk.Pair.Swaps.vu	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JASpec	JJLk.Pair.Swaps.mk	constructor	false	false	propext,Classical.choice,Quot.sound
+CONST	JASpec	JJLk.Pair.Swaps.vuSame	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JALaw	JJLk.Pair.DisjointLayer.test_two	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JALaw	JJLk.Pair.DisjointLayer.factor	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JALaw	JJLk.Pair.DisjointLayer.weight	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JALaw	JJLk.Pair.DisjointLayer.test_mul	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JALaw	JJLk.Pair.DisjointLayer.test_one	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JALaw	JJLk.Pair.DisjointLayer.weight.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JANet	JJLk.Pair.DisjointLayer.circuit._proof_2	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JANet	JJLk.Pair.DisjointLayer.circuit._proof_3	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JANet	JJLk.Pair.DisjointLayer.circuit._proof_1	theorem	false	false	propext
+CONST	JANet	JJLk.Pair.DisjointLayer.circuit._proof_4	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JANet	JJLk.Pair.DisjointLayer.perm	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JANet	JJLk.Pair.DisjointLayer.circuit._proof_6	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JANet	JJLk.Pair.DisjointLayer.act_twice	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JANet	JJLk.Pair.DisjointLayer.circuit	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JANet	JJLk.Pair.DisjointLayer.act	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JANet	JJLk.Pair.DisjointLayer.act_off	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JANet	JJLk.Pair.DisjointLayer.circuit._proof_5	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JANet	JJLk.Pair.DisjointLayer.act_on	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JANet	_private.JANet.0.JJLk.Pair.DisjointLayer.act_off.match_1_1	def	true	false	
+CONST	JANet	JJLk.Pair.DisjointLayer.program	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JASwaps	JJLk.Pair.exists_swaps	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JEBlock	_private.JEBlock.0.JJLk.Pair.exists_block_even._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JEBlock	JJLk.Pair.exists_block_even	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JEBlock	JJLk.Pair.exists_block	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JTBatch	JJLk.Pair.exists_batches	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JHBias	_private.JHBias.0.JJLk.Pair.choose_bias._simp_1_3	theorem	true	false	propext
+CONST	JHBias	_private.JHBias.0.JJLk.Pair.batch_capacity._proof_1_5	theorem	true	false	propext,Quot.sound
+CONST	JHBias	_private.JHBias.0.JJLk.Pair.choose_bias._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	JHBias	_private.JHBias.0.JJLk.Pair.batch_capacity._proof_1_6	theorem	true	false	propext,Quot.sound
+CONST	JHBias	_private.JHBias.0.JJLk.Pair.choose_bias._simp_1_8	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JHBias	_private.JHBias.0.JJLk.Pair.choose_bias._simp_1_9	theorem	true	false	propext
+CONST	JHBias	_private.JHBias.0.JJLk.Pair.choose_bias._simp_1_5	theorem	true	false	propext
+CONST	JHBias	_private.JHBias.0.JJLk.Pair.batch_capacity	theorem	true	false	propext,Quot.sound
+CONST	JHBias	_private.JHBias.0.JJLk.Pair.choose_bias._simp_1_4	theorem	true	false	propext
+CONST	JHBias	_private.JHBias.0.JJLk.Pair.choose_bias._simp_1_6	theorem	true	false	propext
+CONST	JHBias	_private.JHBias.0.JJLk.Pair.choose_bias._simp_1_7	theorem	true	false	propext
+CONST	JHBias	_private.JHBias.0.JJLk.Pair.batch_capacity._proof_1_4	theorem	true	false	propext,Quot.sound
+CONST	JHBias	JJLk.Pair.choose_bias	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JHBias	_private.JHBias.0.JJLk.Pair.choose_bias._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	JHBias	_private.JHBias.0.JJLk.Pair.batch_capacity._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	JHBias	_private.JHBias.0.JJLk.Pair.batch_capacity._proof_1_3	theorem	true	false	propext,Quot.sound
+CONST	JHBias	_private.JHBias.0.JJLk.Pair.batch_capacity._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	JMCore	JJLk.Pair.Match.rate_inside	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JMCore	JJLk.Pair.Match.next_expect	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JMCore	_private.JMCore.0.JJLk.Pair.Match.rate_inside._simp_1_5	theorem	true	false	propext
+CONST	JMCore	JJLk.Pair.Match.adj.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JMCore	JJLk.Pair.Match.rate_valid	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JMCore	_private.JMCore.0.JJLk.Pair.Match.two_backward._simp_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JMCore	_private.JMCore.0.JJLk.Pair.Match.rate_inside._simp_1_4	theorem	true	false	propext
+CONST	JMCore	_private.JMCore.0.JJLk.Pair.Match.rate_inside._simp_1_2	theorem	true	false	propext
+CONST	JMCore	_private.JMCore.0.JJLk.Pair.Match.rate_inside._simp_1_6	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JMCore	_private.JMCore.0.JJLk.Pair.Match.rate_inside._simp_1_7	theorem	true	false	propext
+CONST	JMCore	_private.JMCore.0.JJLk.Pair.Match.rate_cross._simp_1_3	theorem	true	false	propext
+CONST	JMCore	JJLk.Pair.Match.two_backward	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JMCore	_private.JMCore.0.JJLk.Pair.Match.rate_cross._simp_1_5	theorem	true	false	propext
+CONST	JMCore	JJLk.Pair.Match.adj_backward	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JMCore	_private.JMCore.0.JJLk.Pair.Match.rate_cross._simp_1_1	theorem	true	false	propext
+CONST	JMCore	JJLk.Pair.Match.adj	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JMCore	JJLk.Pair.Match.rate_cross	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JMCore	_private.JMCore.0.JJLk.Pair.Match.one_backward._simp_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JMCore	JJLk.Pair.Match.rate	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JMCore	JJLk.Pair.Match.two_forward	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JMCore	JJLk.Pair.Match.one_backward	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JMCore	JJLk.Pair.Match.Good	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JMCore	JJLk.Pair.Match.one_forward	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JMCore	JJLk.Pair.Match.adj_forward	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JMCore	_private.JMCore.0.JJLk.Pair.Match.rate_inside._simp_1_1	theorem	true	false	propext
+CONST	JMCore	JJLk.Pair.Match.target._proof_1	theorem	false	false	propext
+CONST	JMCore	JJLk.Pair.Match.target	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JMCore	_private.JMCore.0.JJLk.Pair.Match.rate_inside._simp_1_3	theorem	true	false	propext
+CONST	JMCore	_private.JMCore.0.JJLk.Pair.Match.rate_cross._simp_1_7	theorem	true	false	propext
+CONST	JMCore	_private.JMCore.0.JJLk.Pair.Match.rate_cross._simp_1_2	theorem	true	false	propext
+CONST	JMCore	_private.JMCore.0.JJLk.Pair.Match.rate_cross._simp_1_6	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JMCore	_private.JMCore.0.JJLk.Pair.Match.rate_cross._simp_1_4	theorem	true	false	propext
+CONST	JMSwaps	JJLk.Pair.Match.diagonal_test	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JMSwaps	JJLk.Pair.Match.Balanced.sides	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JMSwaps	JJLk.Pair.Match.Balanced	inductive	false	false	propext,Classical.choice,Quot.sound
+CONST	JMSwaps	JJLk.Pair.Match.Vertical._proof_1	theorem	false	false	propext
+CONST	JMSwaps	JJLk.Pair.Match.Vertical	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JMSwaps	JJLk.Pair.Match.finish_one	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JMSwaps	JJLk.Pair.Match.Balanced.rl	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JMSwaps	JJLk.Pair.Match.Balanced.recOn	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JMSwaps	JJLk.Pair.Match.finish_adj	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JMSwaps	JJLk.Pair.Match.base	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JMSwaps	JJLk.Pair.Match.IndexOne	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JMSwaps	JJLk.Pair.Match.Balanced.mk._flat_ctor	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JMSwaps	JJLk.Pair.Match.prefix_index	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JMSwaps	JJLk.Pair.Match.Balanced.casesOn	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JMSwaps	JJLk.Pair.Match.Balanced.mk	constructor	false	false	propext,Classical.choice,Quot.sound
+CONST	JMSwaps	JJLk.Pair.Match.Diagonal	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JMSwaps	JJLk.Pair.Match.Balanced.rec	recursor	false	false	propext,Classical.choice,Quot.sound
+CONST	JMSwaps	JJLk.Pair.Match.Balanced.lr	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JMSwaps	JJLk.Pair.Match.target.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JMSides	JJLk.Pair.Match.step	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JMSides	JJLk.Pair.Match.sides_index	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JMSides	JJLk.Pair.Match.diff_rows	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JMSides	JJLk.Pair.Match.same_row	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JMSides	JJLk.Pair.Match.cross_rows	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JMSides	JJLk.Pair.Match.sides	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JMSides	JJLk.Pair.Match.intermediate	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JMSides	JJLk.Pair.Match.balance	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JMWitness	JJLk.Pair.Match.sides.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JMWitness	JJLk.Pair.Match.witness	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JMWitness	JJLk.Pair.Match.diagonal_exists	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JMWitness	_private.JMWitness.0.JJLk.Pair.Match.witness._proof_1_2	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JMWitness	JJLk.Pair.Match.vertical_exists	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JMMatching	JJLk.Pair.Match.exact	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JMMatching	_private.JMMatching.0.JJLk.Pair.matching._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	JMMatching	JJLk.Pair.matching	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JMMatching	JJLk.Pair.Match.reindex	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlockPush	JJLk.Pair.rows_expect_joint	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JPBlockPush	JJLk.Pair.rows_push_joint	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JXFinish	JJLk.Pair.PairFinish.paired.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JXFinish	JJLk.Pair.pairFinish	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JXFinish	JJLk.Pair.PairFinish.color.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JXFinish	JJLk.Pair.PairFinish.kernel.congr_simp	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JXFinish	JJLk.Pair.PairFinish.paired	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JXFinish	JJLk.Pair.PairFinish.regroup.eq_1	theorem	false	false	
+CONST	JXFinish	JJLk.Pair.PairFinish.paired_push	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JXFinish	JJLk.Pair.PairFinish.columns_diff	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JXFinish	JJLk.Pair.PairFinish.same	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JXFinish	JJLk.Pair.PairFinish.kernel	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JXFinish	JJLk.Pair.PairFinish.kernel_total	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JXFinish	_private.JXFinish.0.JJLk.Pair.PairFinish.localize._simp_1_2	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JXFinish	JJLk.Pair.PairFinish.regroup._proof_2	theorem	false	false	
+CONST	JXFinish	JJLk.Pair.PairFinish.color	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JXFinish	JJLk.Pair.PairFinish.color.congr_simp	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JXFinish	JJLk.Pair.PairFinish.regroup._proof_1	theorem	false	false	
+CONST	JXFinish	JJLk.Pair.PairFinish.regroup	def	false	false	
+CONST	JXFinish	JJLk.Pair.PairFinish.localize	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JXFinish	JJLk.Pair.PairFinish.kernel.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JZBack	JJLk.Pair.finish_bound	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JZBack	_private.JZBack.0.JJLk.Pair.finish_bound._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JZBack	_private.JZBack.0.JJLk.Pair.finish_bound._proof_1_2	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JZNormalize	_private.JZNormalize.0.JJLk.Pair.Prog.uniform_of_constant._simp_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JZNormalize	JJLk.Pair.Prog.uniform_of_constant	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JZNormalize	JJLk.Pair.Prog.total_two	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JZNormalize	JJLk.Pair.Prog.eliminate	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JFAffine	JJLk.Pair.sharp_affineRow	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JFAffine	JJLk.Pair.exists_sharp	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JFAffine	JJLk.Pair.exists_sharp_prime_pow	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JFAffine	JJLk.Pair.Sharp.relabel	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JFAffine	JJLk.Pair.affineRow	def	false	false	propext,Quot.sound
+CONST	JNBounds	_private.JNBounds.0.JJLk.Pair.grid_count._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	JNBounds	JJLk.Pair.grid_count	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JNBounds	_private.JNBounds.0.JJLk.Pair.square_dyadic	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JNBounds	_private.JNBounds.0.JJLk.Pair.grid_count._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	JRRate	JJLk.Pair.pair_cost_of_grid	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JRRate	_private.JRRate.0.JJLk.Pair.pair_upper_of_grid._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	JRRate	JJLk.Pair.GridStep	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JRRate	_private.JRRate.0.JJLk.Pair.pair_dyadic_of_grid._proof_1_2	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JRRate	_private.JRRate.0.JJLk.Pair.pair_dyadic_of_grid._proof_1_3	theorem	true	false	propext,Quot.sound
+CONST	JRRate	_private.JRRate.0.JJLk.Pair.question_four_three_of_grid._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	JRRate	JJLk.Pair.pair_upper_of_grid	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JRRate	JJLk.Pair.pair_dyadic_of_grid	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JRRate	_private.JRRate.0.JJLk.Pair.pair_cost_of_grid._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	JRRate	_private.JRRate.0.JJLk.Pair.pair_dyadic_of_grid._proof_1_5	theorem	true	false	propext,Quot.sound
+CONST	JRRate	_private.JRRate.0.JJLk.Pair.question_four_three_of_grid._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	JRRate	_private.JRRate.0.JJLk.Pair.pair_dyadic_of_grid._proof_1_6	theorem	true	false	propext,Quot.sound
+CONST	JRRate	_private.JRRate.0.JJLk.Pair.pair_dyadic_of_grid._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JRRate	JJLk.Pair.question_four_three_of_grid	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JRRate	JJLk.Pair.ordered_bits	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JRRate	_private.JRRate.0.JJLk.Pair.pair_dyadic_of_grid._proof_1_7	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JRRate	_private.JRRate.0.JJLk.Pair.pair_upper_of_grid._proof_1_2	theorem	true	false	propext,Quot.sound
+CONST	JRRate	JJLk.Pair.pair_bits_of_grid	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JRRate	_private.JRRate.0.JJLk.Pair.pair_dyadic_of_grid._proof_1_4	theorem	true	false	propext,Quot.sound
+CONST	JZGrid	_private.JZGrid.0.JJLk.Pair.pair_grid._proof_1_5	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JZGrid	_private.JZGrid.0.JJLk.Pair.pair_grid._proof_1_7	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JZGrid	_private.JZGrid.0.JJLk.Pair.pair_grid._proof_1_6	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JZGrid	_private.JZGrid.0.JJLk.Pair.pair_grid._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JZGrid	_private.JZGrid.0.JJLk.Pair.pair_grid._proof_1_8	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JZGrid	JJLk.Pair.pair_grid	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JZGrid	_private.JZGrid.0.JJLk.Pair.pair_grid._proof_1_2	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JZGrid	_private.JZGrid.0.JJLk.Pair.pair_grid._proof_1_3	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JZGrid	_private.JZGrid.0.JJLk.Pair.pair_grid._proof_1_9	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JZGrid	_private.JZGrid.0.JJLk.Pair.pair_grid._proof_1_4	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JLPath	JJLk.Pair.Path.kernel.match_1	def	false	false	
+CONST	JLPath	JJLk.Pair.Path.output.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JLPath	JJLk.Pair.Path.kernel._f	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JLPath	JJLk.Pair.Path.kernel.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JLPath	JJLk.Pair.Path.fee.congr_simp	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JLPath	JJLk.Pair.Path.kernel	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JLPath	JJLk.Pair.Path.fee.eq_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JLPath	JJLk.Pair.Path.output	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JLPath	_private.JLPath.0.JJLk.Pair.Path.kernel_mass._simp_1_3	theorem	true	false	propext,Quot.sound
+CONST	JLPath	JJLk.Pair.Path.gate_sum	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JLPath	JJLk.Pair.Path.fee._proof_1	theorem	false	false	propext
+CONST	JLPath	JJLk.Pair.Path.split_log	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JLPath	JJLk.Pair.Path.kernel.congr_simp	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JLPath	JJLk.Pair.Path.fee_sum	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JLPath	JJLk.Pair.Path.kernel_nonneg	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JLPath	JJLk.Pair.Path.path_bound	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JLPath	JJLk.Pair.Path.kernel_mass	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JLPath	JJLk.Pair.Path.kernel.eq_2	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JLPath	JJLk.Pair.Path.fee	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JLPath	JJLk.Pair.Path.kernel._sunfold	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JLLower	_private.JLLower.0.JJLk.Pair.order_lower._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JLLower	JJLk.Pair.Path.lower	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JLLower	_private.JLLower.0.JJLk.Pair.pair_lower._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	JLLower	JJLk.Pair.Path.tangent	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JLLower	_private.JLLower.0.JJLk.Pair.Path.uniform_test._simp_1_1	theorem	true	false	propext,Quot.sound
+CONST	JLLower	JJLk.Pair.order_lower	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JLLower	JJLk.Pair.Path.uniform_trace	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JLLower	JJLk.Pair.pair_lower	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JLLower	_private.JLLower.0.JJLk.Pair.Path.lower._simp_1_1	theorem	true	false	propext,Quot.sound
+CONST	JLLower	JJLk.Pair.Path.uniform_test	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JLTheta	JJLk.Pair.pair_theta_of_upper	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JLTheta	_private.JLTheta.0.JJLk.Pair.pair_sandwich._proof_1_1	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JLTheta	_private.JLTheta.0.JJLk.Pair.pair_theta_of_upper._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	JLTheta	JJLk.Pair.pair_theta_of_grid	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JLTheta	JJLk.Pair.pair_sandwich	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JZEnd	JJLk.Pair.pair_cost	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JZEnd	JJLk.Pair.question_four_three	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JZEnd	JJLk.Pair.question_four_three_theta	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JZLists	JJLk.Pair.pairMap._proof_5	theorem	false	false	propext,Quot.sound
+CONST	JZLists	_private.JZLists.0.JJLk.Pair.pairMap._proof_1	theorem	true	false	propext,Quot.sound
+CONST	JZLists	_private.JZLists.0.JJLk.Pair.pairMap._proof_4	theorem	true	false	propext,Quot.sound
+CONST	JZLists	_private.JZLists.0.JJLk.Pair.list_pair_iff._proof_1_2	theorem	true	false	propext,Classical.choice,Quot.sound
+CONST	JZLists	JJLk.Pair.act._proof_2	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JZLists	JJLk.Pair.pairMap	def	false	false	propext,Quot.sound
+CONST	JZLists	JJLk.Pair.pairMap.congr_simp	theorem	false	false	propext,Quot.sound
+CONST	JZLists	JJLk.Pair.act._proof_3	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JZLists	JJLk.Pair.act._proof_1	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JZLists	JJLk.Pair.act	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JZLists	JJLk.Pair.list_pair_iff	theorem	false	false	propext,Classical.choice,Quot.sound
+CONST	JZLists	JJLk.Pair.pairMap._proof_6	theorem	false	false	propext
+CONST	JZLists	_private.JZLists.0.JJLk.Pair.pairMap._proof_2	theorem	true	false	propext,Quot.sound
+CONST	JZLists	_private.JZLists.0.JJLk.Pair.pairMap._proof_3	theorem	true	false	propext,Quot.sound
+CONST	JZLists	_private.JZLists.0.JJLk.Pair.list_pair_iff._proof_1_1	theorem	true	false	propext,Quot.sound
+CONST	JZLists	JJLk.Pair.listPair	def	false	false	propext,Classical.choice,Quot.sound
+CONST	JZLists	_private.JZLists.0.JJLk.Pair.list_pair_iff._proof_1_4	theorem	true	false	propext,Classical.choice,Quot.sound
+PASS	108	1549
